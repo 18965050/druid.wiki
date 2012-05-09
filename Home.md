@@ -1,1 +1,1 @@
-Welcome to the druid wiki!
+English | [首页] (https://github.com/AlibabaTech/druid/wiki/%E9%A6%96%E9%A1%B5)
