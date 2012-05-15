@@ -9,6 +9,7 @@ Druid SQL Parser提供了格式化代码的工具类。
     System.out.println(rs);
 
 输出格式化后的结果：
+
     UPDATE t
     SET name = 'x'
     WHERE id < 100
