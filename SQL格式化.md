@@ -14,3 +14,12 @@ Druid SQL Parser提供了格式化代码的工具类。
     SET name = 'x'
     WHERE id < 100
     LIMIT 10
+
+# 格式化的工具类API
+
+    package com.alibaba.druid.sql;
+    public class SQLUtils {
+        String formatPGSql(String);
+        String formatOracle(String);
+        String formatMySql(String);
+    }
