@@ -8,5 +8,5 @@
 <tr><td>encoding</td><td>com.alibaba.druid.filter.encoding.EncodingConvertFilter</td></tr>
 <tr><td>log4j</td><td>com.alibaba.druid.filter.logging.Log4jFilter</td></tr>
 <tr><td>slf4j</td><td>com.alibaba.druid.filter.logging.Slf4jLogFilter</td></tr>
-<tr><td>commonlogging	com.alibaba.druid.filter.logging.CommonsLogFilter</td></tr>
+<tr><td>commonlogging</td><td>com.alibaba.druid.filter.logging.CommonsLogFilter</td></tr>
 </table>
