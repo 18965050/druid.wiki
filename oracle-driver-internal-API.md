@@ -16,6 +16,7 @@ Oracle Driver的驱动分四种：
 <tr><td>ojdbc5</td><td>11.1.0.x,11.2.0.x</td><td>for use with JDK 1.5</td></tr>
 <tr><td>ojdbc6</td><td>11.1.0.x,11.2.0.x</td><td>for use with JDK 1.6</td></tr>
 </table>
+根据Oracle服务器版本和JDK版本选择相应的Oracle Driver。
 
 ## 版本信息
 在Oracle 10.2.0.x版本之前，Oracle Driver返回的MajorVersion和MinorVersion都是不规范的，返回的值分别是1和0。
