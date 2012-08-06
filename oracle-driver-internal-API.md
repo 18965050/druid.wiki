@@ -7,6 +7,13 @@
             int getMinorVersion();
       }
 
+## 驱动选择
+Oracle Driver的驱动分四种：
+<table>
+<tr><th>驱动</th><th></th>版本范围<th>for JDK版本</th></tr>
+<tr><td>class 12</td><td>9.2.0.x,10.1.0.x,10.2.0.x</td><td>for use with JDK 1.2 and JDK 1.3</td></tr>
+</table>
+
 ## 版本信息
 在Oracle 10.2.0.x版本之前，Oracle Driver返回的MajorVersion和MinorVersion都是不规范的，返回的值分别是1和0。
 <table>
