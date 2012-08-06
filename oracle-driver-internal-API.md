@@ -20,15 +20,6 @@ Oracle Driver的驱动分四种：
 
 ## 版本信息
 在Oracle 10.2.0.x版本之前，Oracle Driver返回的MajorVersion和MinorVersion都是不规范的，返回的值分别是1和0。
-<table>
-<tr><th>Driver Version</th><th>MajorVersion</th><th>MinorVersion</th></tr>
-<tr><td>classes12-9.2.0.x</td><td>1</td><td>0</td></tr>
-<tr><td>classes12-10.1.0.x</td><td>1</td><td>0</td></tr>
-<tr><td>classes12-10.2.0.x</td><td>10</td><td>2</td></tr>
-<tr><td>ojdbc14-9.2.0.x</td><td>1</td><td>0</td></tr>
-<tr><td>ojdbc14-10.1.0.x</td><td>1</td><td>0</td></tr>
-<tr><td>ojdbc14-10.2.0.x</td><td>10</td><td>2</td></tr>
-</table>
 
 # Internal OraclePreparedStatement
 
