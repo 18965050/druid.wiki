@@ -9,6 +9,7 @@
 
 <table>
 <tr><th>Driver Version</th><th>MajorVersion</th><th>MinorVersion</th></tr>
+<tr><td>ojdbc14-9.2.0.x</td><td>1</td><td>0</td></tr>
 <tr><td>ojdbc14-10.1.0.x</td><td>1</td><td>0</td></tr>
 <tr><td>ojdbc14-10.2.0.x</td><td>10</td><td>2</td></tr>
 </table>
