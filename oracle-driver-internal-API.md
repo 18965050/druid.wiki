@@ -34,4 +34,9 @@ Oracle Driver的驱动分四种：
             void exitImplicitCacheToClose() throws java.sql.SQLException;
             void setCheckBindTypes(boolean arg0);
             void setInternalBytes(int arg0, byte[] arg1, int arg2) throws java.sql.SQLException;
+
+            /**
+             * @since 11.2.0.1.0
+             */
+            String getOriginalSql() throws java.sql.SQLException;
       }
