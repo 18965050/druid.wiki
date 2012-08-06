@@ -5,9 +5,12 @@
       public class OracleDriver {
             int getMajorVersion();
             int getMinorVersion();
-            boolean jdbcCompliant();
       }
 
+<table>
+<tr><th>Driver Version</th><th>MajorVersion</th><th>MinorVersion</th></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
 # Internal OraclePreparedStatement
 
