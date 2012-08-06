@@ -1,3 +1,15 @@
+以下是Oracle内部API的介绍
+# Oracle Driver
+
+      package oracle.jdbc;
+      public class OracleDriver {
+            int getMajorVersion();
+            int getMinorVersion();
+            boolean jdbcCompliant();
+      }
+
+
+# Internal OraclePreparedStatement
 
       package oracle.jdbc.internal;
       
