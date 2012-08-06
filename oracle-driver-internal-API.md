@@ -11,7 +11,10 @@
 Oracle Driver的驱动分四种：
 <table>
 <tr><th>驱动</th><th>版本范围</th><th>for JDK版本</th></tr>
-<tr><td>class 12</td><td>9.2.0.x,10.1.0.x,10.2.0.x</td><td>for use with JDK 1.2 and JDK 1.3</td></tr>
+<tr><td>class12</td><td>8.1.x,9.0.x,9.2.0.x,10.1.0.x,10.2.0.x</td><td>for use with JDK 1.2 and JDK 1.3</td></tr>
+<tr><td>ojdbc14</td><td>9.2.0.x,10.1.0.x,10.2.0.x</td><td>use with JDK 1.4 and 1.5</td></tr>
+<tr><td>ojdbc5</td><td>11.1.0.x,11.2.0.x</td><td>for use with JDK 1.5</td></tr>
+<tr><td>ojdbc6</td><td>11.1.0.x,11.2.0.x</td><td>for use with JDK 1.6</td></tr>
 </table>
 
 ## 版本信息
