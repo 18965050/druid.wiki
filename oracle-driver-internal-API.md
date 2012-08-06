@@ -26,6 +26,9 @@ Oracle Driver的驱动分四种：
       package oracle.jdbc.internal;
       
       public interface OraclePreparedStatement {
+            /**
+             * @since 10.1.0.x
+             */
             void enterExplicitCache() throws java.sql.SQLException;
             void enterImplicitCache() throws java.sql.SQLException;
             void exitExplicitCacheToActive() throws java.sql.SQLException;
