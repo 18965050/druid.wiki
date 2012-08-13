@@ -38,7 +38,7 @@ Spring AOP的配置文档： http://static.springsource.org/spring/docs/current/
 	</bean>
 	<aop:config>
 		<aop:advisor advice-ref="druid-stat-interceptor"
-			pointcut-ref="dragoon-service-pointcut" />
+			pointcut-ref="druid-stat-pointcut" />
 	</aop:config>
 
 ##按照BeanId来拦截配置
