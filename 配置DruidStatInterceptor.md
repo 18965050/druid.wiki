@@ -28,7 +28,8 @@ com.alibaba.druid.support.spring.stat.DruidStatInterceptor是一个标准的Spri
 		scope="prototype">
 		<property name="patterns">
 			<list>
-				<value>com.alibaba.dragoon.master.service.*</value>
+				<value>com.mycompany.service.*</value>
+				<value>com.mycompany.dao.*</value>
 			</list>
 		</property>
 	</bean>
