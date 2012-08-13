@@ -18,7 +18,7 @@ com.alibaba.druid.support.spring.stat.DruidStatInterceptor是一个标准的Spri
       	</property>
       </bean>
 
-## 正则拦截配置
+## 方法名正则匹配拦截配置
 
 	<bean id="druid-stat-pointcut" class="org.springframework.aop.support.JdkRegexpMethodPointcut"
 		scope="prototype">
