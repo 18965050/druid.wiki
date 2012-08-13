@@ -23,3 +23,19 @@ WebStatFilter用于采集web-jdbc关联监控的数据。
       		<param-name>exclusions</param-name>
       		<param-value>*.js,*.gif,*.jpg,*.png,*.css,*.ico,/druid/*</param-value>
       	</init-param>
+
+# sessionStatMaxCount配置
+缺省sessionStatMaxCount是100,000，也就是10万个。你可以按需要进行配置，比如：
+
+     	<init-param>
+      		<param-name>sessionStatMaxCount</param-name>
+      		<param-value>1000</param-value>
+      	</init-param>
+
+# sessionStatEnable配置
+你可以关闭session统计功能，比如：
+
+     	<init-param>
+      		<param-name>sessionStatEnable</param-name>
+      		<param-value>false</param-value>
+      	</init-param>
