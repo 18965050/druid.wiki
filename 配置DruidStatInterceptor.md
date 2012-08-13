@@ -9,8 +9,8 @@ com.alibaba.druid.support.spring.stat.DruidStatInterceptor是一个标准的Spri
       </bean>
       
       <bean id="druid-type-proxyCreator" class="com.alibaba.druid.support.spring.stat.BeanTypeAutoProxyCreator">
-      	<!-- 所有Repository的派生类被拦截监控  -->
-      	<property name="targetBeanType" value="org.springframework.data.repository.Repository" />
+      	<!-- 所有ABCInterface的派生类被拦截监控  -->
+      	<property name="targetBeanType" value="xxxx.ABCInterface" />
       	<property name="interceptorNames">
       		<list>
       			<value>druid-stat-interceptor</value>
