@@ -2,6 +2,9 @@ Druid提供了Spring和Jdbc的关联监控。
 
 # 配置spring
 com.alibaba.druid.support.spring.stat.DruidStatInterceptor是一个标准的Spring MethodInterceptor。可以灵活进行AOP配置。
+
+Spring AOP的配置文档： http://static.springsource.org/spring/docs/current/spring-framework-reference/html/aop-api.html
+
 ## 按类型拦截配置
       
       <bean id="druid-stat-interceptor"
