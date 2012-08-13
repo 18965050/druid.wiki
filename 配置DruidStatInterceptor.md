@@ -37,7 +37,7 @@ com.alibaba.druid.support.spring.stat.DruidStatInterceptor是一个标准的Spri
 			pointcut-ref="dragoon-service-pointcut" />
 	</aop:config>
 
-##按照BeanName来拦截配置
+##按照BeanId来拦截配置
 
 
       <bean id="druid-stat-interceptor"
@@ -49,7 +49,7 @@ com.alibaba.druid.support.spring.stat.DruidStatInterceptor是一个标准的Spri
 		<property name="proxyTargetClass" value="true" />
 		<property name="beanNames">
 			<list>
-				<!-- 这里配置需要拦截的beanName列表 -->
+				<!-- 这里配置需要拦截的bean id列表 -->
 				<value>xxx-dao</value>
 				<value>xxx-service</value>
 			</list>
