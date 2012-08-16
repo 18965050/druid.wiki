@@ -6,3 +6,4 @@
 3. 当新设置的值大于原来的值，DruidDataSource的存储数组扩容。
 4. 当新设置的值小于原来的值，DruidDataSource的存储数组根据poolingCount + activeCount的决定是否缩小容量。
 5. 当新设置的值小于原来的值，不会立刻关闭超出内容的部分，而是等到DestroyThread调度时做shrink才释放。
+6. 新修改的maxActive不能小于minIdle。
