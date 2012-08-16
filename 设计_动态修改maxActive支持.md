@@ -1,4 +1,4 @@
-在0.2.6之后，开始支持动态修改maxActive。
+在0.2.6之后，开始支持动态修改maxActive，增强对动态配置的支持。
 
 # 实现
 1. DruidDataSource初始化之后，也就是inited=true，修改maxActive记录info级别的日志。
