@@ -48,7 +48,9 @@ WebStatFilter用于采集web-jdbc关联监控的数据。
       		<param-value>xxx.user</param-value>
       	</init-param>
 
-根据需要，把其中的xxx.user修改为你user信息保存在session中的sessionName
+根据需要，把其中的xxx.user修改为你user信息保存在session中的sessionName。
+
+注意：如果你session中保存的是非string类型的对象，需要重载toString方法。
 
 # principalCookieName
 如果你的user信息保存在cookie中，你可以配置principalCookieName，使得druid知道当前的user是谁
