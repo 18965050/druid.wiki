@@ -39,3 +39,13 @@ WebStatFilter用于采集web-jdbc关联监控的数据。
       		<param-name>sessionStatEnable</param-name>
       		<param-value>false</param-value>
       	</init-param>
+
+# principalSessionName配置
+你可以配置principalSessionName，使得druid能够知道当前的session的用户是谁。比如：
+
+     	<init-param>
+      		<param-name>principalSessionName</param-name>
+      		<param-value>xxx.user</param-value>
+      	</init-param>
+
+根据需要，把其中的xxx.user修改为你user信息保存在session中的sessionName
