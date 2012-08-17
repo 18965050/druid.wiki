@@ -25,7 +25,7 @@ WebStatFilter用于采集web-jdbc关联监控的数据。
       	</init-param>
 
 # sessionStatMaxCount配置
-缺省sessionStatMaxCount是100,000，也就是10万个。你可以按需要进行配置，比如：
+缺省sessionStatMaxCount是1000个。你可以按需要进行配置，比如：
 
      	<init-param>
       		<param-name>sessionStatMaxCount</param-name>
