@@ -73,6 +73,14 @@ StatFilter支持一种简化配置方式，和上面的配置等同的。如下�
       	<property name="filters" value="mergeStat" />
       </bean>
 
+也可以通过connectProperties属性来打开mergeSql功能，例如：
+
+      <bean id="dataSource" class="com.alibaba.druid.pool.DruidDataSource" init-method="init" destroy-method="close">
+      	... ...
+      	<property name="filters" value="stat" />
+      	<property name="connectionProperties" value="druid.stat.mergeSql=true" />
+      </bean>
+
 # 5. 慢SQL记录
 StatFilter属性slowSqlMillis用来配置SQL慢的标准，执行时间超过slowSqlMillis的就是慢。slowSqlMillis的缺省值为3000，也就是3秒。
 
