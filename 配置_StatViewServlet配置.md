@@ -50,3 +50,15 @@ StatViewSerlvet展示出来的监控信息比较敏感，是系统运行的内�
       128.242.127.1/24
 
 24表示，前面24位是子网掩码，比对的时候，前面24位相同就匹配。
+
+# 配置resetEnable
+在StatViewSerlvet输出的html页面中，有一个功能是Reset All，执行这个操作之后，会导致所有计数器清零，重新技术。你可以通过配置参数关闭它。
+
+      <servlet>
+          <servlet-name>DruidStatView</servlet-name>
+          <servlet-class>com.alibaba.druid.support.http.StatViewServlet</servlet-class>
+      	<init-param>
+      		<param-name>resetEnable</param-name>
+      		<param-value>false</param-value>
+      	</init-param>
+      </servlet>
