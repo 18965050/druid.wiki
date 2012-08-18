@@ -20,7 +20,7 @@ StatFilter可以和其他的Filter配置使用，比如：
 
 在上面的配置中，StatFilter和Log4jFilter组合使用。
 
-# 通过proxyFilters属性配置
+# 3. 通过proxyFilters属性配置
 别名配置是通过filters属性配置的，filters属性的类型是String。如果需要通过bean的方式配置，使用proxyFilters属性。
 
 	<bean id="stat-filter" class="com.alibaba.druid.filter.stat.StatFilter">
