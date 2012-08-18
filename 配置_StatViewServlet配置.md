@@ -6,7 +6,7 @@ Druid内置提供了一个StatViewServlet用于展示Druid的统计信息。
 
 注意：使用StatViewServlet，建议使用druid 0.2.6以上版本。
 
-# 配置web.xml
+# 1. 配置web.xml
 StatViewServlet是一个标准的javax.servlet.http.HttpServlet，需要配置在你web应用中的WEB-INF/web.xml中。
 
       <servlet>
@@ -18,7 +18,7 @@ StatViewServlet是一个标准的javax.servlet.http.HttpServlet，需要配置�
           <url-pattern>/druid/*</url-pattern>
       </servlet-mapping>
 
-# 配置allow和deny
+# 2. 配置allow和deny
 StatViewSerlvet展示出来的监控信息比较敏感，是系统运行的内部情况，如果你需要做访问控制，可以配置allow和deny这两个参数。比如：
 
       <servlet>
@@ -51,7 +51,7 @@ StatViewSerlvet展示出来的监控信息比较敏感，是系统运行的内�
 
 24表示，前面24位是子网掩码，比对的时候，前面24位相同就匹配。
 
-# 配置resetEnable
+# 3. 配置resetEnable
 在StatViewSerlvet输出的html页面中，有一个功能是Reset All，执行这个操作之后，会导致所有计数器清零，重新技术。你可以通过配置参数关闭它。
 
       <servlet>
