@@ -72,3 +72,21 @@ StatFilter支持一种简化配置方式，和上面的配置等同的。如下�
       	... ...
       	<property name="filters" value="mergeStat" />
       </bean>
+
+# 4. 慢SQL记录
+StatFilter属性slowSqlMillis用来配置SQL慢的标准，执行时间超过slowSqlMillis的就是慢。slowSqlMillis的缺省值为3000，也就是3秒。
+
+	<bean id="stat-filter" class="com.alibaba.druid.filter.stat.StatFilter">
+		<property name="slowSqlMillis" value="10000" />
+		<property name="logSlowSql" value="true" />
+	</bean>
+
+在上面的配置中，slowSqlMillis被修改为10秒，并且通过日志输出执行慢的SQL。
+
+slowSqlMillis属性也可以通过connectProperties来配置，例如：
+
+      <bean id="dataSource" class="com.alibaba.druid.pool.DruidDataSource" init-method="init" destroy-method="close">
+      	... ...
+      	<property name="filters" value="stat" />
+      	<property name="connectionProperties" value="druid.stat.slowSqlMillis=5000" />
+      </bean>
