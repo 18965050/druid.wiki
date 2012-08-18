@@ -27,8 +27,6 @@ StatFilter可以和其他的Filter配置使用，比如：
 		<property name="slowSqlMillis" value="10000" />
 		<property name="logSlowSql" value="true" />
 	</bean>
-
-
 	<bean id="dataSource" class="com.alibaba.druid.pool.DruidDataSource"
 		init-method="init" destroy-method="close">
 		... ...
@@ -38,7 +36,31 @@ StatFilter可以和其他的Filter配置使用，比如：
 				<ref bean="stat-filter" />
 			</list>
 		</property>
-		<property name="filters" value="log4j" />
 	</bean>
 
 其中filters和proxyFilters属性是组合关系的，不是替换的，在上面的配置中，dataSource有了两个Filter，StatFilter和Log4jFilter。
+
+# 3. SQL合并配置
+当你程序中存在没有参数化的sql执行时，sql统计的效果会不好。比如：
+
+	select * from t where id = 1
+	select * from t where id = 2
+	select * from t where id = 3
+
+在统计中，显示为3条sql，这不是我们希望要的效果。StatFilter提供合并的功能，能够将这3个SQL合并为如下的SQL
+
+	select * from t where id = ?
+
+配置StatFilter的mergeSql属性：
+	<bean id="stat-filter" class="com.alibaba.druid.filter.stat.StatFilter">
+		<property name="mergeSql" value="true" />
+	</bean>
+	<bean id="dataSource" class="com.alibaba.druid.pool.DruidDataSource"
+		init-method="init" destroy-method="close">
+		... ...
+		<property name="proxyFilters">
+			<list>
+				<ref bean="stat-filter" />
+			</list>
+		</property>
+	</bean>
