@@ -51,7 +51,8 @@ StatFilter可以和其他的Filter配置使用，比如：
 
 	select * from t where id = ?
 
-配置StatFilter的mergeSql属性：
+* 配置StatFilter的mergeSql属性
+
 	<bean id="stat-filter" class="com.alibaba.druid.filter.stat.StatFilter">
 		<property name="mergeSql" value="true" />
 	</bean>
@@ -64,3 +65,11 @@ StatFilter可以和其他的Filter配置使用，比如：
 			</list>
 		</property>
 	</bean>
+
+* StatFilter支持一种简化配置方式，和上面的配置等同的。如下：
+
+      <bean id="dataSource" class="com.alibaba.druid.pool.DruidDataSource" init-method="init" destroy-method="close">
+      	... ...
+      	<property name="filters" value="mergeStat" />
+      </bean>
+
