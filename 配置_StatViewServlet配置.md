@@ -4,6 +4,8 @@ Druid内置提供了一个StatViewServlet用于展示Druid的统计信息。
 * 提供监控信息展示的html页面
 * 提供监控信息的JSON API
 
+注意：使用StatViewServlet，建议使用druid 0.2.6以上版本。
+
 # 配置web.xml
 StatViewServlet是一个标准的javax.servlet.http.HttpServlet，需要配置在你web应用中的WEB-INF/web.xml中。
 
