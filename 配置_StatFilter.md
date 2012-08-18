@@ -38,3 +38,5 @@ StatFilter可以和其他的Filter配置使用，比如：
 		</property>
 		<property name="filters" value="log4j" />
 	</bean>
+
+其中filters和proxyFilters属性是组合关系的，不是替换的，在上面的配置中，dataSource有了两个Filter，StatFilter和Log4jFilter。
