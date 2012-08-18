@@ -40,7 +40,7 @@ StatFilter可以和其他的Filter配置使用，比如：
 
 其中filters和proxyFilters属性是组合关系的，不是替换的，在上面的配置中，dataSource有了两个Filter，StatFilter和Log4jFilter。
 
-# 3. SQL合并配置
+# 4. SQL合并配置
 当你程序中存在没有参数化的sql执行时，sql统计的效果会不好。比如：
 
 	select * from t where id = 1
@@ -73,7 +73,7 @@ StatFilter支持一种简化配置方式，和上面的配置等同的。如下�
       	<property name="filters" value="mergeStat" />
       </bean>
 
-# 4. 慢SQL记录
+# 5. 慢SQL记录
 StatFilter属性slowSqlMillis用来配置SQL慢的标准，执行时间超过slowSqlMillis的就是慢。slowSqlMillis的缺省值为3000，也就是3秒。
 
 	<bean id="stat-filter" class="com.alibaba.druid.filter.stat.StatFilter">
