@@ -15,3 +15,36 @@ StatViewServlet是一个标准的javax.servlet.http.HttpServlet，需要配置�
           <servlet-name>DruidStatView</servlet-name>
           <url-pattern>/druid/*</url-pattern>
       </servlet-mapping>
+
+# 配置allow和deny
+StatViewSerlvet展示出来的监控信息比较敏感，是系统运行的内部情况，如果你需要做访问控制，可以配置allow和deny这两个参数。比如：
+
+      <servlet>
+          <servlet-name>DruidStatView</servlet-name>
+          <servlet-class>com.alibaba.druid.support.http.StatViewServlet</servlet-class>
+      	<init-param>
+      		<param-name>allow</param-name>
+      		<param-value>128.242.127.1/24,128.242.128.1</param-value>
+      	</init-param>
+      	<init-param>
+      		<param-name>deny</param-name>
+      		<param-value>128.242.127.4</param-value>
+      	</init-param>
+      </servlet>
+
+## 判断规则
+* deny优先于allow，如果在deny列表中，就算在allow列表中，也会被拒绝。
+* 如果allow没有配置或者为空，则允许所有访问
+
+## ip配置规则
+配置的格式
+
+      <IP>
+      或者
+      <IP>/<SUB_NET_MASK_size>
+
+其中
+
+      128.242.127.1/24
+
+24表示，前面24位是子网掩码，比对的时候，前面24位相同就匹配。
