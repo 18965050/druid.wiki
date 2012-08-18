@@ -10,3 +10,12 @@ StatFilter的别名是stat，这个别名映射配置信息保存在druid-xxx.ja
       	<property name="filters" value="stat" />
       </bean>
 
+# 2. 组合配置
+StatFilter可以和其他的Filter配置使用，比如：
+
+      <bean id="dataSource" class="com.alibaba.druid.pool.DruidDataSource" init-method="init" destroy-method="close">
+      	... ...
+      	<property name="filters" value="stat,log4j" />
+      </bean>
+
+在上面的配置中，StatFilter和Log4jFilter组合使用。
