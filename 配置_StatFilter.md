@@ -75,11 +75,11 @@ StatFilter支持一种简化配置方式，和上面的配置等同的。如下�
 
 mergeStat是的MergeStatFilter缩写，我们看MergeStatFilter的实现：
 
-public class MergeStatFilter extends StatFilter {
-	public MergeStatFilter() {
-		super.setMergeSql(true);
-	}
-}
+      public class MergeStatFilter extends StatFilter {
+      	public MergeStatFilter() {
+      		super.setMergeSql(true);
+      	}
+      }
 
 从实现代码来看，仅仅是一个mergeSql的缺省值。
 
