@@ -73,6 +73,16 @@ StatFilter支持一种简化配置方式，和上面的配置等同的。如下�
       	<property name="filters" value="mergeStat" />
       </bean>
 
+mergeStat是的MergeStatFilter缩写，我们看MergeStatFilter的实现：
+
+public class MergeStatFilter extends StatFilter {
+	public MergeStatFilter() {
+		super.setMergeSql(true);
+	}
+}
+
+从实现代码来看，仅仅是一个mergeSql的缺省值。
+
 也可以通过connectProperties属性来打开mergeSql功能，例如：
 
       <bean id="dataSource" class="com.alibaba.druid.pool.DruidDataSource" init-method="init" destroy-method="close">
