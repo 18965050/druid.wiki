@@ -65,3 +65,9 @@ StatViewSerlvet展示出来的监控信息比较敏感，是系统运行的内�
       		<param-value>false</param-value>
       	</init-param>
       </servlet>
+
+# 4. 按需要配置Spring和Web的关联监控
+* Web关联监控配置 <br/>
+https://github.com/AlibabaTech/druid/wiki/%E9%85%8D%E7%BD%AE_%E9%85%8D%E7%BD%AEWebStatFilter
+* Spring关联监控配置 <br/>
+https://github.com/AlibabaTech/druid/wiki/%E9%85%8D%E7%BD%AE_Druid%E5%92%8CSpring%E5%85%B3%E8%81%94%E7%9B%91%E6%8E%A7%E9%85%8D%E7%BD%AE
