@@ -14,3 +14,15 @@ druid.filters.commonLogging=com.alibaba.druid.filter.logging.CommonsLogFilter
           ... ...
           <property name="filters" value="stat,log4j" />
       </bean>
+
+# loggerName配置
+LogFilter都是缺省使用四种不同的Logger执行输出，看实现代码：
+
+      public abstract class LogFilter {
+          protected String          dataSourceLoggerName                 = "druid.sql.DataSource";
+          protected String          connectionLoggerName                 = "druid.sql.Connection";
+          protected String          statementLoggerName                  = "druid.sql.Statement";
+          protected String          resultSetLoggerName                  = "druid.sql.ResultSet";
+      }
+
+你可以根据你的需要修改，在log4j.properties文件上做配置时，注意配置使用相关的logger。
