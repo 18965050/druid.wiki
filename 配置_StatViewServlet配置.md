@@ -18,7 +18,9 @@ StatViewServlet是一个标准的javax.servlet.http.HttpServlet，需要配置�
           <url-pattern>/druid/*</url-pattern>
       </servlet-mapping>
 
-根据配置中的url-pattern来访问内置监控页面，如果是上面的配置，内置监控页面的首页是/druid/index.html 例如http://110.76.43.235:9000/druid/index.html
+根据配置中的url-pattern来访问内置监控页面，如果是上面的配置，内置监控页面的首页是/druid/index.html
+
+例如http://110.76.43.235:9000/druid/index.html
 
 # 2. 配置allow和deny
 StatViewSerlvet展示出来的监控信息比较敏感，是系统运行的内部情况，如果你需要做访问控制，可以配置allow和deny这两个参数。比如：
