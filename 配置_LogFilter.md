@@ -2,10 +2,11 @@ Druid内置提供了三种LogFilter（Log4jFilter、CommonsLogFilter、Slf4jLogF
 
 # 别名映射
 在druid-xxx.jar!/META-INF/druid-filter.properties文件中描述了这三种Filter的别名
-druid.filters.log4j=com.alibaba.druid.filter.logging.Log4jFilter
-druid.filters.slf4j=com.alibaba.druid.filter.logging.Slf4jLogFilter
-druid.filters.commonlogging=com.alibaba.druid.filter.logging.CommonsLogFilter
-druid.filters.commonLogging=com.alibaba.druid.filter.logging.CommonsLogFilter
+
+      druid.filters.log4j=com.alibaba.druid.filter.logging.Log4jFilter
+      druid.filters.slf4j=com.alibaba.druid.filter.logging.Slf4jLogFilter
+      druid.filters.commonlogging=com.alibaba.druid.filter.logging.CommonsLogFilter
+      druid.filters.commonLogging=com.alibaba.druid.filter.logging.CommonsLogFilter
 
 他们的别名分别是log4j、slf4j、commonlogging和commonLogging。其中commonlogging和commonLogging只是大小写不同。
 
