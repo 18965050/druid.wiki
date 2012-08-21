@@ -1,1 +1,16 @@
-Druid内置提供了三种LogFilter（Log4jFilter、CommonsLogFilter、Slf4jLogFilter），用于输出JDBC执行的日志。
+Druid内置提供了三种LogFilter（Log4jFilter、CommonsLogFilter、Slf4jLogFilter），用于输出JDBC执行的日志。这些Filter都是Filter-Chain扩展机制中的Filter，所以配置方式可以参考这里：https://github.com/AlibabaTech/druid/wiki/%E9%85%8D%E7%BD%AE_Filter%E9%85%8D%E7%BD%AE
+
+# 别名映射
+在druid-xxx.jar!/META-INF/druid-filter.properties文件中描述了这三种Filter的别名
+druid.filters.log4j=com.alibaba.druid.filter.logging.Log4jFilter
+druid.filters.slf4j=com.alibaba.druid.filter.logging.Slf4jLogFilter
+druid.filters.commonlogging=com.alibaba.druid.filter.logging.CommonsLogFilter
+druid.filters.commonLogging=com.alibaba.druid.filter.logging.CommonsLogFilter
+
+他们的别名分别是log4j、slf4j、commonlogging和commonLogging。其中commonlogging和commonLogging只是大小写不同。
+
+      <bean id="dataSource" class="com.alibaba.druid.pool.DruidDataSource"
+          init-method="init" destroy-method="close">
+          ... ...
+          <property name="filters" value="stat,log4j" />
+      </bean>
