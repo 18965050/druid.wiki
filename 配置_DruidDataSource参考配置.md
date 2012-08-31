@@ -1,4 +1,5 @@
 以下是一个参考的连接池配置：
+
       <bean id="dataSource" class="com.alibaba.druid.pool.DruidDataSource" init-method="init" destroy-method="close"> 
           <!-- 基本属性 url、user、password -->
           <property name="url" value="${jdbc_url}" />
