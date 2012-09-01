@@ -3,8 +3,8 @@ ConfigFilter的作用包括：
 * 从远程http文件中读取配置
 * 为数据库密码提供加密功能
 
-# 1. 配置ConfigFilter
-## a) 配置文件从本地文件系统中读取
+# 1 配置ConfigFilter
+## 1.1 配置文件从本地文件系统中读取
 
       <bean id="dataSource" class="com.alibaba.druid.pool.DruidDataSource"
           init-method="init" destroy-method="close">
@@ -12,7 +12,7 @@ ConfigFilter的作用包括：
           <property name="connectionProperties" value="config.file=file:///home/admin/druid-pool.properties" />
       </bean>
 
-## b) 配置文件从远程http服务器中读取
+## 1.2 配置文件从远程http服务器中读取
 
       <bean id="dataSource" class="com.alibaba.druid.pool.DruidDataSource"
           init-method="init" destroy-method="close">
@@ -25,8 +25,8 @@ ConfigFilter的作用包括：
 
 数据库密码直接写在配置中，对运维安全来说，是一个很大的挑战。Druid为此提供一种数据库密码加密的手段ConfigFilter。
 
-# 2. 数据库密码加密
-## a) 执行命令加密数据库密码
+# 2 数据库密码加密
+## 2.1 执行命令加密数据库密码
 在命令行中执行如下命令：
 <pre>
 java -cp druid-0.2.6.jar com.alibaba.druid.filter.config.ConfigTools you_password
@@ -37,7 +37,7 @@ h9gzp23dkJIZ95Xzj/waxsC2oJ1JoWTh76o4aw7+uGGh63ovAULVOrPewOwHP5i3LCIXqNyvpxJ2nceD
 </pre>
 输入你的数据库秘密，输出的是加密后的结果。
 
-## b) 配置数据源，提示Druid数据源需要对数据库密码进行解密。
+## 2.2 配置数据源，提示Druid数据源需要对数据库密码进行解密。
 
     <bean id="dataSource" class="com.alibaba.druid.pool.DruidDataSource"
           init-method="init" destroy-method="close">
