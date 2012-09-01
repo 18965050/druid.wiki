@@ -38,11 +38,11 @@ h9gzp23dkJIZ95Xzj/waxsC2oJ1JoWTh76o4aw7+uGGh63ovAULVOrPewOwHP5i3LCIXqNyvpxJ2nceD
 输入你的数据库秘密，输出的是加密后的结果。
 
 ## 配置数据源，提示Druid数据源需要对数据库密码进行解密。
+
     <bean id="dataSource" class="com.alibaba.druid.pool.DruidDataSource"
           init-method="init" destroy-method="close">
           <property name="url" value="jdbc:derby:memory:spring-test;create=true" />
           <property name="username" value="sa" />
           <property name="password" value="h9gzp23dkJIZ95Xzj/waxsC2oJ1JoWTh76o4aw7+uGGh63ovAULVOrPewOwHP5i3LCIXqNyvpxJ2nceDFBbzVw==" />
           <property name="filters" value="config" />
-          <property name="connectionProperties" value="config.file=http://127.0.0.1/druid-pool.properties" />
       </bean>
