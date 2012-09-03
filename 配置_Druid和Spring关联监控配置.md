@@ -60,7 +60,7 @@ Spring AOP的配置文档： http://static.springsource.org/spring/docs/current/
 		</property>
 		<property name="interceptorNames">
 			<list>
-				<value>dragoon-dao-interceptor</value>
+				<value>druid-stat-interceptor</value>
 			</list>
 		</property>
 	</bean>
