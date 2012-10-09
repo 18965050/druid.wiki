@@ -63,6 +63,7 @@ WebStatFilter用于采集web-jdbc关联监控的数据。
 根据需要，把其中的xxx.user修改为你user信息保存在cookie中的cookieName
 
 # profileEnable
+配置profileEnable能够监控单个url调用的sql列表。
 
     <init-param>
         <param-name>profileEnable</param-name>
