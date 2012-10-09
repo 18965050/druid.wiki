@@ -61,3 +61,10 @@ WebStatFilter用于采集web-jdbc关联监控的数据。
       	</init-param>
 
 根据需要，把其中的xxx.user修改为你user信息保存在cookie中的cookieName
+
+# profileEnable
+
+    <init-param>
+        <param-name>profileEnable</param-name>
+        <param-value>true</param-value>
+    </init-param>
