@@ -101,11 +101,19 @@ META-INF/druid/wall/sqlserver
 
 ## 本身的配置
 <table>
-配置项	 缺省值	 描述
+<tr>
+<th>配置项</th>
+<th>缺省值</th>
+</tr>
+<tr>
+<td>
 dir	 按照dbType计算。
-mysql : META-INF/druid/wall/mysql 
-oracle : META-INF/druid/wall/oracle 
-sqlserver : META-INF/druid/wall/sqlserver	 
+</td>
+<td>
+mysql : META-INF/druid/wall/mysql  <br/>
+oracle : META-INF/druid/wall/oracle   <br/>
+sqlserver : META-INF/druid/wall/sqlserver  <br/>	 
+</td>
 </table>
 
 ## 拦截配置－语句
