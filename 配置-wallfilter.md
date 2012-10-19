@@ -107,30 +107,56 @@ META-INF/druid/wall/sqlserver
 </tr>
 <tr>
 <td>
-dir	 按照dbType计算。
+dir	 
 </td>
 <td>
+按照dbType分别配置: <br>
 mysql : META-INF/druid/wall/mysql  <br/>
 oracle : META-INF/druid/wall/oracle   <br/>
 sqlserver : META-INF/druid/wall/sqlserver  <br/>	 
 </td>
+</tr>
 </table>
 
 ## 拦截配置－语句
 <table>
-配置项	 缺省值	 描述
-selelctAllow	 true	 是否允许执行SELECT语句
-selectIntoAllow	 true	 SELECT查询中是否允许INTO字句
-deleteAllow	 true	 是否允许执行DELETE语句
-updateAllow	 true	 是否允许执行UPDATE语句
-insertAllow	 true	 是否允许执行INSERT语句
-mergeAllow	 true	 是否允许执行MERGE语句，这个只在Oracle中有用
-truncateAllow	 false	 truncate语句是危险，缺省关闭，若需要自行打开
-commentAllow	 false	 是否允许语句中存在注释，Oracle的用户不用担心，Wall能够识别hints和注释的区别
-noneBaseStatementAllow	 false	 是否允许非以上基本语句的其他语句，缺省关闭，通过这个选项就能够屏蔽DDL。
+<tr>
+<th>配置项</th>
+<th>缺省值</th>
+<th>描述</th>
+</tr>
+<tr>
+<td>selelctAllow</td><td>true</td><td>是否允许执行SELECT语句</td>
+</tr>
+<tr>
+<td>selectIntoAllow</td><td>true</td><td>SELECT查询中是否允许INTO字句</td>
+</tr>
+<tr>
+<td>deleteAllow</td><td>true</td><td>是否允许执行DELETE语句</td>
+</tr>
+<tr>
+<td>updateAllow</td><td>true</td><td>是否允许执行UPDATE语句</td>
+</tr>
+<tr>
+<td>insertAllow</td><td>true</td><td>是否允许执行INSERT语句</td>
+</tr>
+<tr>
+<td>mergeAllow</td><td>true</td><td>是否允许执行MERGE语句，这个只在Oracle中有用</td>
+</tr>
+<tr>
+<td>truncateAllow</td><td>false</td><td>truncate语句是危险，缺省关闭，若需要自行打开</td>
+</tr>
+<tr>
+<td>commentAllow</td><td>false</td><td>是否允许语句中存在注释，Oracle的用户不用担心，Wall能够识别hints和注释的区别</td>
+</tr>
+<tr>
+<td>noneBaseStatementAllow</td><td>false</td><td>是否允许非以上基本语句的其他语句，缺省关闭，通过这个选项就能够屏蔽DDL。</td>
+</tr>
+<tr>
 multiStatementAllow	 false	 是否允许一次执行多条语句，缺省关闭
-如果把selectIntoAllow、deleteAllow、updateAllow、insertAllow、mergeAllow都设置为false，这就是一个只读数据源了。
+</tr>
 </table>
+如果把selectIntoAllow、deleteAllow、updateAllow、insertAllow、mergeAllow都设置为false，这就是一个只读数据源了。
 
 ## 拦截配置－永真条件
 <table>
