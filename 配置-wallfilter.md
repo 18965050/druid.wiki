@@ -95,3 +95,68 @@ META-INF/druid/wall/sqlserver
               </list>
           </property>
       </bean>
+
+
+# WallConfig详细说明
+
+## 本身的配置
+<table>
+配置项	 缺省值	 描述
+dir	 按照dbType计算。
+mysql : META-INF/druid/wall/mysql 
+oracle : META-INF/druid/wall/oracle 
+sqlserver : META-INF/druid/wall/sqlserver	 
+</table>
+
+## 拦截配置－语句
+<table>
+配置项	 缺省值	 描述
+selelctAllow	 true	 是否允许执行SELECT语句
+selectIntoAllow	 true	 SELECT查询中是否允许INTO字句
+deleteAllow	 true	 是否允许执行DELETE语句
+updateAllow	 true	 是否允许执行UPDATE语句
+insertAllow	 true	 是否允许执行INSERT语句
+mergeAllow	 true	 是否允许执行MERGE语句，这个只在Oracle中有用
+truncateAllow	 false	 truncate语句是危险，缺省关闭，若需要自行打开
+commentAllow	 false	 是否允许语句中存在注释，Oracle的用户不用担心，Wall能够识别hints和注释的区别
+noneBaseStatementAllow	 false	 是否允许非以上基本语句的其他语句，缺省关闭，通过这个选项就能够屏蔽DDL。
+multiStatementAllow	 false	 是否允许一次执行多条语句，缺省关闭
+如果把selectIntoAllow、deleteAllow、updateAllow、insertAllow、mergeAllow都设置为false，这就是一个只读数据源了。
+</table>
+
+## 拦截配置－永真条件
+<table>
+配置项	 缺省值	 描述
+selectWhereAlwayTrueCheck	 true	 检查SELECT语句的WHERE子句是否是一个永真条件
+selectHavingAlwayTrueCheck	 true	 检查SELECT语句的HAVING子句是否是一个永真条件
+deleteWhereAlwayTrueCheck	 true	 检查DELETE语句的WHERE子句是否是一个永真条件
+updateWhereAlayTrueCheck	 true	 检查UPDATE语句的WHERE子句是否是一个永真条件
+</table>
+
+## 其他拦截配置
+<table>
+配置项	 缺省值	 描述
+selectIntoOutfileAllow	 false	 SELECT ... INTO OUTFILE 是否允许，这个是mysql注入攻击的常见手段，缺省是禁止的
+selectUnionCheck	 true	 检测SELECT UNION
+</table>
+
+## 禁用对象检测配置
+<table>
+配置项	 缺省值	 描述
+tableCheck	 true	 检测是否使用了禁用的表
+schemaCheck	 true	 检测是否使用了禁用的Schema
+functionCheck	 true	 检测是否使用了禁用的函数
+objectCheck	 true	 检测是否使用了“禁用对对象”
+variantCheck	 true	 检测是否使用了“禁用的变量”
+readOnlyTables	 空	 指定的表只读，不能够在SELECT INTO、DELETE、UPDATE、INSERT、MERGE中作为"被修改表"出现
+</table>
+
+## WallFiler配置说明
+<table>
+配置项	 缺省值	 描述
+logViolation	 false	 对被认为是攻击的SQL进行LOG.error输出
+throwException	 true	对被认为是攻击的SQL抛出SQLExcepton
+config	 	 
+provider	 	 
+</table>
+刚开始引入WallFilter的时候，把logViolation设置为true，而throwException设置为false。就可以观察是否存在违规的情况，同时不影响业务运行。
