@@ -223,13 +223,13 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <td>logViolation</td><td>false</td><td>对被认为是攻击的SQL进行LOG.error输出</td>
 </tr>
 <tr>
-<td>throwException</td><td>true</td><td>对被认为是攻击的SQL抛出SQLExcepton<td>
+<td>throwException</td><td>true</td><td>对被认为是攻击的SQL抛出SQLExcepton</td>
 </tr>
 <tr>
-<td>config</td>	 	 
+<td>config</td><td></td><td></td>
 </tr>
 <tr>
-<td>provider</td>
+<td>provider</td><td></td><td></td>
 </tr>
 </table>
 刚开始引入WallFilter的时候，把logViolation设置为true，而throwException设置为false。就可以观察是否存在违规的情况，同时不影响业务运行。
