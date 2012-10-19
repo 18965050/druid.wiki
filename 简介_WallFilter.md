@@ -10,4 +10,4 @@ WallFilter针对不同的数据库使用不同的SQL Parser和相关配置信息
 WallFilter在运行之后，会使用LRU Cache算法维护一个白名单列表，白名单最多1000个SQL。正常的SQL在白名单中，每次检测只需要一次加锁和一次hash查找，预计在50 nano以内。在白名单之外的SQL检测，预计在50微秒以内。
 
 # 配置
-
+详细配置看[这里](配置_WallFilter)
