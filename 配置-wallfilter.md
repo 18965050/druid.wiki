@@ -153,18 +153,27 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <td>noneBaseStatementAllow</td><td>false</td><td>是否允许非以上基本语句的其他语句，缺省关闭，通过这个选项就能够屏蔽DDL。</td>
 </tr>
 <tr>
-multiStatementAllow	 false	 是否允许一次执行多条语句，缺省关闭
+<td>multiStatementAllow</td><td>false</td><td>是否允许一次执行多条语句，缺省关闭</td>
 </tr>
 </table>
 如果把selectIntoAllow、deleteAllow、updateAllow、insertAllow、mergeAllow都设置为false，这就是一个只读数据源了。
 
 ## 拦截配置－永真条件
 <table>
-配置项	 缺省值	 描述
-selectWhereAlwayTrueCheck	 true	 检查SELECT语句的WHERE子句是否是一个永真条件
-selectHavingAlwayTrueCheck	 true	 检查SELECT语句的HAVING子句是否是一个永真条件
-deleteWhereAlwayTrueCheck	 true	 检查DELETE语句的WHERE子句是否是一个永真条件
-updateWhereAlayTrueCheck	 true	 检查UPDATE语句的WHERE子句是否是一个永真条件
+<tr>
+<td>配置项</td><td>缺省值</td><td>描述</td>
+</tr>
+<tr>
+<td>selectWhereAlwayTrueCheck</td><td>true</td><td>检查SELECT语句的WHERE子句是否是一个永真条件</td>
+</tr>
+<td>selectHavingAlwayTrueCheck</td><td>true</td><td>检查SELECT语句的HAVING子句是否是一个永真条件</td>
+</tr>
+<tr>
+<td>deleteWhereAlwayTrueCheck</td><td>true</td><td>检查DELETE语句的WHERE子句是否是一个永真条件</td>
+</tr>
+<tr>
+<td>updateWhereAlayTrueCheck</td><td>true</td><td>检查UPDATE语句的WHERE子句是否是一个永真条件</td>
+</tr>
 </table>
 
 ## 其他拦截配置
