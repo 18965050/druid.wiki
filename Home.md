@@ -1,4 +1,4 @@
-English | [中文] (首页)
+English | [中文](首页)
 
 # Download
 * github https://github.com/AlibabaTech/druid/downloads
