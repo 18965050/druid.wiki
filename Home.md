@@ -1,4 +1,4 @@
-English | [中文](Home_cn)
+English | [中文](https://github.com/AlibabaTech/druid/wiki/Home_cn)
 
 # Download
 * github https://github.com/AlibabaTech/druid/downloads
