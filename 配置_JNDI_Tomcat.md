@@ -16,7 +16,7 @@ com.alibaba.druid.pool.DruidDataSourceFactory实现了javax.naming.spi.ObjectFac
           url="jdbc:derby:memory:tomcat-jndi;create=true"
           />
 
-前半部分是基本信息，不能少的，后半部分是连接池的参数，具体参数看这里，大多数情况driverClassName可以自动识别的，具体查看FAQ
+前半部分是基本信息，不能少的，后半部分是连接池的参数，具体参数看这里，大多数情况driverClassName可以自动识别的
 
 # 添加Filter
       <Resource
