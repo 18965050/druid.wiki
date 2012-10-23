@@ -14,6 +14,6 @@
 <td>0.2.7<／td><td>通过构造函数传入参数指定fair或者unfair，缺省fair<／td><td>按需要配置，但是比较麻烦<／td>
 </tr>
 <tr>
-<td>0.2.8<／td><td>缺省unfair，通过构造函数传入参数指定fair或者unfair，如果DruidDataSource还没有初始化，修改maxWait大于0，自动转换为fair模式<／td><td>智能配置，能够兼顾性能和公平性<／td>
+<td>0.2.8<／td><td>缺省unfair，通过构造函数传入参数指定fair或者unfair；<br/>如果DruidDataSource还没有初始化，修改maxWait大于0，自动转换为fair模式<／td><td>智能配置，能够兼顾性能和公平性<／td>
 </tr>
 </table>
