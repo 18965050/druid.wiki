@@ -7,7 +7,7 @@
 <th>版本</th><th>处理方式</th><th>效果</th>
 </tr>
 <tr>
-<td>0.2.3之前</td><td>unfair</td><td>并发性能很好，maxWait>0的配置下，出现严重不公平现象</td>
+<td>0.2.3之前</td><td>unfair</td><td>并发性能很好。<br/>maxWait>0的配置下，出现严重不公平现象</td>
 </tr>
 <tr>
 <td>0.2.3 ~ 0.2.6</td><td>fair</td><td>公平，但是并发性能很差</td>
