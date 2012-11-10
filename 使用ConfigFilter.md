@@ -39,7 +39,7 @@ java -cp druid-0.2.8.jar com.alibaba.druid.filter.config.ConfigTools you_passwor
 <pre>
 h9gzp23dkJIZ95Xzj/waxsC2oJ1JoWTh76o4aw7+uGGh63ovAULVOrPewOwHP5i3LCIXqNyvpxJ2nceDFBbzVw==
 </pre>
-输入你的数据库秘密，输出的是加密后的结果。
+输入你的数据库密码，输出的是加密后的结果。
 
 ## 2.2 配置数据源，提示Druid数据源需要对数据库密码进行解密。
 
