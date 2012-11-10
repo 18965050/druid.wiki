@@ -50,6 +50,6 @@ h9gzp23dkJIZ95Xzj/waxsC2oJ1JoWTh76o4aw7+uGGh63ovAULVOrPewOwHP5i3LCIXqNyvpxJ2nceD
 
 ## 2.3 配置参数，让ConfigFilter解密密码
 有三种方式配置：
-1. 可以在配置文件my.properties中指定config.decrypt=true
-2. 也可以在DruidDataSource的ConnectionProperties中指定config.decrypt=true
-3. 也可以在jvm启动参数中指定-Ddruid.config.decrypt=true
+1) 可以在配置文件my.properties中指定config.decrypt=true <br/>
+2) 也可以在DruidDataSource的ConnectionProperties中指定config.decrypt=true <br/>
+3) 也可以在jvm启动参数中指定-Ddruid.config.decrypt=true <br/>
