@@ -45,4 +45,5 @@ h9gzp23dkJIZ95Xzj/waxsC2oJ1JoWTh76o4aw7+uGGh63ovAULVOrPewOwHP5i3LCIXqNyvpxJ2nceD
           <property name="username" value="sa" />
           <property name="password" value="h9gzp23dkJIZ95Xzj/waxsC2oJ1JoWTh76o4aw7+uGGh63ovAULVOrPewOwHP5i3LCIXqNyvpxJ2nceDFBbzVw==" />
           <property name="filters" value="config" />
+          <property name="connectionProperties" value="config.decrypt=true" />
       </bean>
