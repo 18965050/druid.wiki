@@ -36,6 +36,8 @@ Spring AOP的配置文档： http://static.springsource.org/spring/docs/current/
 			</list>
 		</property>
 	</bean>
+
+        <!-- <aop:config proxy-target-class="true"> -->
 	<aop:config>
 		<aop:advisor advice-ref="druid-stat-interceptor"
 			pointcut-ref="druid-stat-pointcut" />
