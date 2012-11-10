@@ -37,11 +37,18 @@ Spring AOP的配置文档： http://static.springsource.org/spring/docs/current/
 		</property>
 	</bean>
 
-        <!-- <aop:config proxy-target-class="true"> -->
 	<aop:config>
 		<aop:advisor advice-ref="druid-stat-interceptor"
 			pointcut-ref="druid-stat-pointcut" />
 	</aop:config>
+
+有些情况下，可能你需要配置proxy-target-class，例如：
+
+	<aop:config proxy-target-class="true">
+		<aop:advisor advice-ref="druid-stat-interceptor"
+			pointcut-ref="druid-stat-pointcut" />
+	</aop:config>
+ 
 
 ##按照BeanId来拦截配置
 
