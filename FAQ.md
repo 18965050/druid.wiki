@@ -71,23 +71,23 @@ the maxIdle property for Druid compatible with DBCP, maxIdle is a confusing conc
 DruidDataSource support JNDI, see here : http://code.alibabatech.com/wiki/pages/viewpage.action?pageId=2916633 <br/>
 the concrete implementation of the class is this : com.alibaba.druid.pool.DruidDataSourceFactory, you can read the code to deep understanding.
 
-# 18. 我的应用已使用DBCP，是代码中写死的，怎样更换为Druid？
-可以的，Druid提供了一个中完全平滑迁移DBCP的办法。
-* 1) 从https://github.com/AlibabaTech/druid-wrapper/downloads 下载druid-wrapper-0.0.1-SNAPSHOT.jar <br/>
-* 2) 加入druid-xxx.jar <br/>
-* 3) 从你的WEB-INF/lib/中删除dbcp-xxx.jar <br/>
-* 4) 按需要加上配置，比如JVM启动参数加上-Ddruid.filters=stat，动态配置druid的filters <br/>
+# 18. my application has been used DBCP, is dead code written, how to replacement for Druid?
+Druid provides a completely smooth migration DBCP way.
+* 1) download file : http://repo1.maven.org/maven2/com/alibaba/druid/druid-wrapper/0.2.8/druid-wrapper-0.2.8.jar <br/>
+* 2) add druid-xxx.jar and druid-wrapper-x.x.x-jar to library <br/>
+* 3) remove dbcp-xxx.jar and commons-pool.jar form WEB-INF/lib/ <br/>
+* 4) according to need add configuration, such as JVM startup parameters "-Ddruid.filters=stat", dynamic config druid filters<br/>
 
-这种用法，使得可以在一些非自己开发的应用中使用Druid，例如在sonar中部署druid，sonar是一个使用jruby开发的web应用，写死了DBCP，只能够通过这种方法来更换。
+In this usage, making Druid can be used in existing applications such as sonar, sonar is web application written in ruby, write dead DBCP, only through this method to replace.
 
-# 19. 我想试用快照版本，怎么获取？
-直接获取快照版本的地址是：http://code.alibabatech.com/mvn/snapshots/com/alibaba/druid/ ，使用快照版本建议加入我们QQ群 92748305，遇到问题直接反馈给我们。
+# 19. I'd like try a version of snapshots, how to do?
+see here : http://code.alibabatech.com/mvn/snapshots/com/alibaba/druid/
 
-# 20. 有一些SQL执行很慢，我希望日志记录下来，怎么设置？
-在StatFilter配置中有慢SQL执行日志记录，看这里 https://github.com/AlibabaTech/druid/wiki/%E9%85%8D%E7%BD%AE_StatFilter
+# 20. Some SQL execution is very slow, and I hope that a log record, how to do?
+In StatFilter slow SQL execution logging configuration, see here : https://github.com/AlibabaTech/druid/wiki/%E9%85%8D%E7%BD%AE_StatFilter
 
-# 21. 我希望加密我的数据库密码怎么吧
-运维和DBA都不希望把密码明文直接写在配置文件中，Druid提供了数据库秘密加密的功能。具体看这里：https://github.com/AlibabaTech/druid/wiki/%E4%BD%BF%E7%94%A8ConfigFilter
+# 21. I want to encrypt the database password, how to do?
+DBA does not want to directly write the password in the config file, Druid provide the features that encrypted database password. see here : https://github.com/AlibabaTech/druid/wiki/%E4%BD%BF%E7%94%A8ConfigFilter
 
-# 22. 如何参与Druid的开发
-Druid是一个通过github开源的项目，github的特性，使得你很容易参与其中。这里有详细说明 https://github.com/AlibabaTech/druid/wiki/%E5%A6%82%E4%BD%95%E5%8F%82%E4%B8%8E
+# 22. How to participate in the development of Druid?
+Druid is an open source project, hosted on github.com, you can "pull request". see here : https://github.com/AlibabaTech/druid/wiki/%E5%A6%82%E4%BD%95%E5%8F%82%E4%B8%8E
