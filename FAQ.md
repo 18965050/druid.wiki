@@ -1,22 +1,22 @@
-欢迎大家使用Druid，常见问题在这里解答，希望对大家有所帮助。
+Welcome everyone to use Druid, FAQ answers here, we want to help.
 
-# 1. Druid是什么？
-Druid是Java语言中最好的数据库连接池。Druid能够提供强大的监控和扩展功能。
+# 1. What is Druid?
+Druid is the best in the java language database connection pool. Druid to provide a powerful monitoring and extended functionality.
 
-# 2. 在哪里下载druid
-* 正式版本下载：<br/>
+# 2. Where to download?
+* released version download：<br/>
 github downloads : https://github.com/AlibabaTech/druid/downloads <br/>
-maven中央仓库: http://central.maven.org/maven2/com/alibaba/druid/ <br/>
-Alibaba开源下载: http://code.alibabatech.com/mvn/releases/com/alibaba/druid/ <br/>
+maven central repository: http://central.maven.org/maven2/com/alibaba/druid/ <br/>
+Alibaba open source repository: http://code.alibabatech.com/mvn/releases/com/alibaba/druid/ <br/>
 
-* 快照版本下载<br/>
+* snapshots versions<br/>
 http://code.alibabatech.com/mvn/snapshots/com/alibaba/druid/
 
-# 3. 怎么获取Druid的源码
-Driud是一个开源项目，源码托管在github上，源代码仓库地址是 https://github.com/AlibabaTech/druid 。同时每次Druid发布正式版本和快照的时候，都会把源码打包，你可以从上面的下载地址中找到相关版本的源码
+# 3. how to get the source code
+Driud is an open source project, hosting on github, source code repository: https://github.com/AlibabaTech/druid
 
-# 4. 怎么配置maven
-Druid 0.1.18之后版本都发布到maven中央仓库中，所以你只需要在项目的pom.xml中加上dependency就可以了。例如：
+# 4. maven config
+since 0.1.18, druid deploy to maven central repository, so you only need to add the dependency to the pom.xml, such as:
 
 		<dependency>
 			<groupId>com.alibaba</groupId>
