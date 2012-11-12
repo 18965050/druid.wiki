@@ -69,7 +69,7 @@ the maxIdle property for Druid compatible with DBCP, maxIdle is a confusing conc
 
 # 17. To use DruidDataSource in JNDI?
 DruidDataSource support JNDI, see here : http://code.alibabatech.com/wiki/pages/viewpage.action?pageId=2916633 <br/>
-具体实现的类是这个：com.alibaba.druid.pool.DruidDataSourceFactory，你可以阅读代码加深理解。
+the concrete implementation of the class is this : com.alibaba.druid.pool.DruidDataSourceFactory, you can read the code to deep understanding.
 
 # 18. 我的应用已使用DBCP，是代码中写死的，怎样更换为Druid？
 可以的，Druid提供了一个中完全平滑迁移DBCP的办法。
