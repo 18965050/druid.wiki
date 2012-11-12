@@ -1,3 +1,5 @@
+English | [中文](https://github.com/AlibabaTech/druid/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+
 Welcome everyone to use Druid, FAQ answers here, we want to help.
 
 # 1. What is Druid?
