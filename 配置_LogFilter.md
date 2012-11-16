@@ -44,28 +44,30 @@ LogFilter都是缺省使用四种不同的Logger执行输出，看实现代码�
         </property>
     </bean>
 
-|| 参数 || ||
-| dataSourceLogEnabled | |
-| connectionLogEnabled | |
-| connectionLogErrorEnabled | |
-| statementLogEnabled | |
-| statementLogErrorEnabled | |
-| resultSetLogEnabled | |
-| resultSetLogErrorEnabled | |
-| connectionConnectBeforeLogEnable | |
-| connectionConnectAfterLogEnable | |
-| connectionCommitAfterLogEnable | |
-| connectionRollbackAfterLogEnable | |
-| connectionCloseAfterLogEnable | |
-| statementCreateAfterLogEnable | |
-| statementPrepareAfterLogEnable | |
-| statementPrepareCallAfterLogEnable | |
-| statementExecuteAfterLogEnable| |
-| statementExecuteQueryAfterLogEnable | |
-| statementExecuteUpdateAfterLogEnable | |
-| statementExecuteBatchAfterLogEnable | |
-| statementCloseAfterLogEnable | |
-| statementParameterSetLogEnable | |
-| resultSetNextAfterLogEnable | |
-| resultSetOpenAfterLogEnable | |
-| resultSetCloseAfterLogEnable | |
+<table>
+<tr><td>参数</td><td></td></tr>
+<tr><td> dataSourceLogEnabled</td><td></td></tr>
+<tr><td> connectionLogEnabled</td><td></td></tr>
+<tr><td> connectionLogErrorEnabled</td><td></td></tr>
+<tr><td> statementLogEnabled</td><td></td></tr>
+<tr><td> statementLogErrorEnabled</td><td></td></tr>
+<tr><td> resultSetLogEnabled</td><td></td></tr>
+<tr><td> resultSetLogErrorEnabled</td><td></td></tr>
+<tr><td> connectionConnectBeforeLogEnable</td><td></td></tr>
+<tr><td> connectionConnectAfterLogEnable</td><td></td></tr>
+<tr><td> connectionCommitAfterLogEnable</td><td></td></tr>
+<tr><td> connectionRollbackAfterLogEnable</td><td></td></tr>
+<tr><td> connectionCloseAfterLogEnable</td><td></td></tr>
+<tr><td> statementCreateAfterLogEnable</td><td></td></tr>
+<tr><td> statementPrepareAfterLogEnable</td><td></td></tr>
+<tr><td> statementPrepareCallAfterLogEnable</td><td></td></tr>
+<tr><td> statementExecuteAfterLogEnable</td><td></td></tr>
+<tr><td> statementExecuteQueryAfterLogEnable</td><td></td></tr>
+<tr><td> statementExecuteUpdateAfterLogEnable</td><td></td></tr>
+<tr><td> statementExecuteBatchAfterLogEnable</td><td></td></tr>
+<tr><td> statementCloseAfterLogEnable</td><td></td></tr>
+<tr><td> statementParameterSetLogEnable</td><td></td></tr>
+<tr><td> resultSetNextAfterLogEnable</td><td></td></tr>
+<tr><td> resultSetOpenAfterLogEnable</td><td></td></tr>
+<tr><td> resultSetCloseAfterLogEnable</td><td></td></tr>
+</table>
