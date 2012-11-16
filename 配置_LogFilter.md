@@ -45,12 +45,12 @@ LogFilter都是缺省使用四种不同的Logger执行输出，看实现代码�
     </bean>
 
 <table>
-<tr><td>参数</td><td></td></tr>
-<tr><td> dataSourceLogEnabled</td><td></td></tr>
-<tr><td> connectionLogEnabled</td><td></td></tr>
-<tr><td> connectionLogErrorEnabled</td><td></td></tr>
-<tr><td> statementLogEnabled</td><td></td></tr>
-<tr><td> statementLogErrorEnabled</td><td></td></tr>
+<tr><td>参数</td><td>说明</td></tr>
+<tr><td> dataSourceLogEnabled</td><td>所有DataSource相关的日志</td></tr>
+<tr><td> connectionLogEnabled</td><td>所有连接相关的日志</td></tr>
+<tr><td> connectionLogErrorEnabled</td><td>所有连接上发生异常的日志</td></tr>
+<tr><td> statementLogEnabled</td><td>所有Statement相关的日志</td></tr>
+<tr><td> statementLogErrorEnabled</td><td>所有Statement发生异常的日志</td></tr>
 <tr><td> resultSetLogEnabled</td><td></td></tr>
 <tr><td> resultSetLogErrorEnabled</td><td></td></tr>
 <tr><td> connectionConnectBeforeLogEnable</td><td></td></tr>
