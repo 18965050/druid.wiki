@@ -31,16 +31,15 @@ LogFilter都是缺省使用四种不同的Logger执行输出，看实现代码�
 # 配置输出日志
 缺省输入的日志信息全面，但是内容比较多，有时候我们需要定制化配置日志输出。
 
-
-  <bean id="log-filter" class="com.alibaba.druid.filter.logging.Log4jFilter">
-      <property name="resultSetLogEnabled" value="false" />
-  </bean>
-
-  <bean id="dataSource" class="com.alibaba.druid.pool.DruidDataSource" init-method="init" destroy-method="close">
-      ...
-      <property name="proxyFilters">
-          <list>
-              <ref bean="log-filter"/>
-          </list>
-      </property>
-  </bean>
+    <bean id="log-filter" class="com.alibaba.druid.filter.logging.Log4jFilter">
+        <property name="resultSetLogEnabled" value="false" />
+    </bean>
+    
+    <bean id="dataSource" class="com.alibaba.druid.pool.DruidDataSource" init-method="init" destroy-method="close">
+        ...
+        <property name="proxyFilters">
+            <list>
+                <ref bean="log-filter"/>
+            </list>
+        </property>
+    </bean>
