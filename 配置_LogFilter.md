@@ -43,3 +43,29 @@ LogFilter都是缺省使用四种不同的Logger执行输出，看实现代码�
             </list>
         </property>
     </bean>
+
+|| 参数 || ||
+| dataSourceLogEnabled | |
+| connectionLogEnabled | |
+| connectionLogErrorEnabled | |
+| statementLogEnabled | |
+| statementLogErrorEnabled | |
+| resultSetLogEnabled | |
+| resultSetLogErrorEnabled | |
+| connectionConnectBeforeLogEnable | |
+| connectionConnectAfterLogEnable | |
+| connectionCommitAfterLogEnable | |
+| connectionRollbackAfterLogEnable | |
+| connectionCloseAfterLogEnable | |
+| statementCreateAfterLogEnable | |
+| statementPrepareAfterLogEnable | |
+| statementPrepareCallAfterLogEnable | |
+| statementExecuteAfterLogEnable| |
+| statementExecuteQueryAfterLogEnable | |
+| statementExecuteUpdateAfterLogEnable | |
+| statementExecuteBatchAfterLogEnable | |
+| statementCloseAfterLogEnable | |
+| statementParameterSetLogEnable | |
+| resultSetNextAfterLogEnable | |
+| resultSetOpenAfterLogEnable | |
+| resultSetCloseAfterLogEnable | |
