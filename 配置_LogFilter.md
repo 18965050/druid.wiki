@@ -71,3 +71,13 @@ LogFilter都是缺省使用四种不同的Logger执行输出，看实现代码�
 <tr><td> resultSetOpenAfterLogEnable</td><td></td></tr>
 <tr><td> resultSetCloseAfterLogEnable</td><td></td></tr>
 </table>
+
+# log4j.properties配置
+如果你使用log4j，可以通过log4j.properties文件配置日志输出选项，例如：
+      
+      log4j.logger.druid.sql=warn,stdout
+      log4j.logger.druid.sql.DataSource=warn,stdout
+      log4j.logger.druid.sql.Connection=warn,stdout
+      log4j.logger.druid.sql.Statement=warn,stdout
+      log4j.logger.druid.sql.ResultSet=warn,stdout
+      
