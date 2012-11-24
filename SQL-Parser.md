@@ -18,3 +18,5 @@ Druid的SQL Parser是手工编写，性能是antlr、javacc之类工具生成的
       SELECT ID, NAME, AGE FROM USER WHERE ID = ?
 
 这样的SQL，druid parser处理大约是5us，也就是每秒中可以处理20万次。
+
+* 测试代码看这里： https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid/benckmark/sql/MySqlPerfTest.java
