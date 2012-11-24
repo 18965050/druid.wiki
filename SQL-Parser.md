@@ -20,3 +20,26 @@ Druid的SQL Parser是手工编写，性能是antlr、javacc之类工具生成的
 这样的SQL，druid parser处理大约是5us，也就是每秒中可以处理20万次。
 
 * 测试代码看这里： https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid/benckmark/sql/MySqlPerfTest.java
+
+# Druid SQL Parser的代码结构
+Druid SQL Parser分三个模块：
+* Parser
+* AST
+* Visitor
+
+## parser
+parser是将输入文本转换为ast（抽象语法树），parser有包括两个部分，Parser和Lexer，其中Lexer实现词法分析，Parser实现语法分析。
+
+## AST
+AST是Abstract Syntax Tree的缩写，也就是抽象语法树。AST是parser输出的结果。
+
+## Visitor
+Visitor是遍历AST的手段，是处理AST最方便的模式，Visitor是一个接口，有缺省什么都没做的实现VistorAdapter。
+
+我们可以实现不同的Visitor来满足不同的需求，Druid内置提供了如下Visitor: 
+* OutputVisitor用来把AST输出为字符串
+* WallVisitor来分析SQL语意来防御SQL注入攻击
+* ParameterizedOutputVisitor用来合并未参数化的SQL进行统计
+* EvalVisitor 用来对SQL表达式求值
+* ExportParameterVisitor用来提取SQL中的变量参数
+* SchemaStatVisitor用来统计SQL中使用的表、字段、过滤条件、排序表达式、分组表达式
