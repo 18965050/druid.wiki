@@ -43,3 +43,6 @@ Visitor是遍历AST的手段，是处理AST最方便的模式，Visitor是一个
 * EvalVisitor 用来对SQL表达式求值
 * ExportParameterVisitor用来提取SQL中的变量参数
 * SchemaStatVisitor用来统计SQL中使用的表、字段、过滤条件、排序表达式、分组表达式
+
+## 方言
+SQL-92、SQL-99等都是标准SQL，mysql/oracle/pg/sqlserver等都是方言，也就是dialect。parser/ast/visitor都需要针对不同的方言进行特别处理。
