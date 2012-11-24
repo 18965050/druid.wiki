@@ -40,7 +40,7 @@ Visitor是遍历AST的手段，是处理AST最方便的模式，Visitor是一个
 * OutputVisitor用来把AST输出为字符串
 * WallVisitor来分析SQL语意来防御SQL注入攻击
 * ParameterizedOutputVisitor用来合并未参数化的SQL进行统计
-* EvalVisitor 用来对SQL表达式求值
+* [EvalVisitor](https://github.com/AlibabaTech/druid/wiki/EvalVisitor) 用来对SQL表达式求值
 * ExportParameterVisitor用来提取SQL中的变量参数
 * SchemaStatVisitor用来统计SQL中使用的表、字段、过滤条件、排序表达式、分组表达式
 
