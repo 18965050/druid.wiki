@@ -1,4 +1,6 @@
-EvalVisitor是Druid SQL Parser中用于对SQL表达式求值的Visitor。主要接口参数定义如下：
+EvalVisitor是Druid SQL Parser中用于对SQL表达式求值的Visitor。某些场景需要对sql中的部分表达式进行求值然后做特别处理，比如说分库分表时，需要根据其中一个表达式进行求值，以判断其对应的分库分表的规则。
+
+主要接口参数定义如下：
 
       public interface SQLEvalVisitor extends SQLASTVisitor {
             // 设置求值的参数
