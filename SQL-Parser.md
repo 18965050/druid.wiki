@@ -1,4 +1,4 @@
-SQL Parser是Druid的一个重要组成部分，Druid内置使用SQL Parser来实现防御SQL注入（[WallFilter](https://github.com/AlibabaTech/druid/wiki/%E7%AE%80%E4%BB%8B_WallFilter)）、合并统计没有参数化的SQL([StatFilter](https://github.com/AlibabaTech/druid/wiki/%E9%85%8D%E7%BD%AE_StatFilter)的mergeSql)。
+SQL Parser是Druid的一个重要组成部分，Druid内置使用SQL Parser来实现防御SQL注入（[WallFilter](https://github.com/AlibabaTech/druid/wiki/%E7%AE%80%E4%BB%8B_WallFilter)）、合并统计没有参数化的SQL([StatFilter](https://github.com/AlibabaTech/druid/wiki/%E9%85%8D%E7%BD%AE_StatFilter)的mergeSql)、[SQL格式化](https://github.com/AlibabaTech/druid/wiki/SQL%E6%A0%BC%E5%BC%8F%E5%8C%96)。
 
 #  各种语法支持
 Druid的sql parser是目前支持各种数据语法最完备的SQL Parser。目前对各种数据库的支持如下：
