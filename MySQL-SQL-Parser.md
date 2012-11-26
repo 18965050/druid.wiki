@@ -1,6 +1,9 @@
 Druid的目标是支持所有的mysql语法，目前已经实现大部分，只差部分ddl。
 
-DDL支持列表
+h1. DML支持情况
+Druid SQL Parser支持所有的mysql dml
+
+h1. DDL支持列表
 <table>
 <tr><td>语句</td><td>是否支持</td></tr>
 <tr><td>ALTER DATABASE</td><td>否</td></tr>
