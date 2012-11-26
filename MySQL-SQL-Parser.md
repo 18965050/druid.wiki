@@ -25,11 +25,8 @@ DDL支持列表
 <tr><td>DROP SERVER</td><td>否</td></tr>
 <tr><td>DROP TABLE</td><td>是</td></tr>
 <tr><td>DROP TRIGGER</td><td>否</td></tr>
+<tr><td>DROP USER</td><td>是</td></tr>
 <tr><td>DROP VIEW</td><td>是</td></tr>
 <tr><td>RENAME TABLE</td><td>是</td></tr>
 <tr><td>TRUNCATE TABLE</td><td>是</td></tr>
 </table>
-
-
-
-
