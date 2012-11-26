@@ -1,4 +1,4 @@
-Druid的目标是支持所有的mysql语法，目前已经实现大部分，只差部分ddl。
+Druid的目标是支持所有的mysql语法，目前已经实现大部分，只差部分不常用的ddl。
 
 # DML支持情况
 Druid SQL Parser支持所有的mysql DML
