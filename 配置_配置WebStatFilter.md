@@ -69,3 +69,5 @@ druid 0.2.7版本开始支持profile，配置profileEnable能够监控单个url�
         <param-name>profileEnable</param-name>
         <param-value>true</param-value>
     </init-param>
+
+![Demo](https://raw.github.com/wiki/AlibabaTech/druid/weburi.png)
