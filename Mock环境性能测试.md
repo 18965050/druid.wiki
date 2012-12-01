@@ -3,7 +3,7 @@
 # 单线程
 单线程执行1,000,000（一百万）次
 <table>
-<tr><td>连接池</td><td>耗时</td></tr>
+<tr><td>连接池</td><td>耗时(毫秒)</td></tr>
 <tr><td>Druid</td><td>1,075</td></tr>
 <tr><td>DBCP</td><td>2,641</td></tr>
 <tr><td>BoneCP</td><td>2,027</td></tr>
