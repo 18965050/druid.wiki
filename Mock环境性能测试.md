@@ -6,12 +6,14 @@
 Mac OS 
 测试执行申请归还连接1,000,000（一百万）次总耗时性能对比。
 
+# 测试环境
 <table>
 <tr><td>操作系统</td><td>OS X 10.8.2</td></tr>
 <tr><td>CPU</td><td>intel i7 2GHz 4核</td></tr>
 <tr><td>JVM</td><td>Java HotSpot(TM) 64-Bit Server VM (build 20.12-b01-434, mixed mode)</td></tr>
 </table>
 
+# 测试结果
 <table>
 <tr><td>连接池</td><td>单线程耗时(毫秒)</td><td>2线程耗时(毫秒)</td><td>5线程耗时(毫秒)</td><td>10线程耗时(毫秒)</td><td>20线程耗时(毫秒)</td><td>50线程耗时(毫秒)</td></tr>
 <tr><td>Druid</td><td>1,102</td><td>1,509</td><td>1,889</td><td>1,904</td><td>2,027</td><td>1,977</td></tr>
