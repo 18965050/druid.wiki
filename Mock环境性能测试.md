@@ -6,7 +6,7 @@
 <tr><td>连接池</td><td>耗时(毫秒)</td></tr>
 <tr><td>Druid</td><td>1,075</td></tr>
 <tr><td>tomcat-jdbc</td><td>1,234</td></tr>
-<tr><td>tomcat-jdbc</td><td>2,641</td></tr>
+<tr><td>DBCP</td><td>2,641</td></tr>
 <tr><td>BoneCP</td><td>2,027</td></tr>
 <tr><td>C3P0</td><td>18,599</td></tr>
 <tr><td>Proxool</td><td>21,161</td></tr>
