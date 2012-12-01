@@ -25,6 +25,6 @@ Mac OS
 <table>
 
 # 结论
-1、Druid是性能最好的数据库连接池，tomcat-jdbc和druid性能接近。
-2、proxool在激烈并发时会抛异常，完全不靠谱。
-3、c3p0最慢，慢到影响sql执行效率的地步。
+1. Druid是性能最好的数据库连接池，tomcat-jdbc和druid性能接近。
+2. proxool在激烈并发时会抛异常，完全不靠谱。
+3. c3p0最慢，慢到影响sql执行效率的地步。
