@@ -42,7 +42,8 @@ oracle : jdbc:oracle:thin:@10.20.149.85:1521:ocnauto
 
 <tr><td>minEvictableIdleTimeMillis</td><td></td><td></td></tr>
 
-<tr><td>connectionInitSqls</td><td></td><td></td></tr>
+<tr><td>connectionInitSqls</td><td></td><td>物理连接初始化的时候执行的sql</td></tr>
+
 <tr><td>exceptionSorter</td><td></td><td></td></tr>
 <tr><td>filters</td><td></td><td></td></tr>
 <tr><td>proxyFilter</td><td></td><td></td></tr>
