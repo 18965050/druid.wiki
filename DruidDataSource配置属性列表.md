@@ -31,9 +31,17 @@ oracle : jdbc:oracle:thin:@10.20.149.85:1521:ocnauto
 <tr><td>testOnBorrow</td><td>true</td><td>申请连接时执行validationQuery检测连接是否有效，做了这个配置会降低性能。</td></tr>
 <tr><td>testOnReturn</td><td>false</td><td>归还连接时执行validationQuery检测连接是否有效，做了这个配置会降低性能</td></tr>
 <tr><td>testWhileIdle</td><td>false</td><td>建议配置为true，不影响性能，并且保证安全性。申请连接的时候检测，如果空闲时间大于timeBetweenEvictionRunsMillis，执行validationQuery检测连接是否有效。</td></tr>
-<tr><td>timeBetweenEvictionRunsMillis</td><td></td><td></td></tr>
-<tr><td>numTestsPerEvictionRun</td><td></td><td>不再使用</td></tr>
+<tr><td>timeBetweenEvictionRunsMillis</td><td></td>
+<td>
+有两个含义：<br/>
+1) Destroy线程会检测连接的间隔时间
+2) testWhileIdle的判断依据，详细看testWhileIdle属性的说明
+</td>
+</tr>
+<tr><td>numTestsPerEvictionRun</td><td></td><td>不再使用，一个DruidDataSource只支持一个EvictionRun</td></tr>
+
 <tr><td>minEvictableIdleTimeMillis</td><td></td><td></td></tr>
+
 <tr><td>connectionInitSqls</td><td></td><td></td></tr>
 <tr><td>exceptionSorter</td><td></td><td></td></tr>
 <tr><td>filters</td><td></td><td></td></tr>
