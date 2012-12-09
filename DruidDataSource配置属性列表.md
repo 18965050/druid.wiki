@@ -10,8 +10,8 @@ oracle : jdbc:oracle:thin:@10.20.149.85:1521:ocnauto
 </td>
 </tr>
 
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td>username</td><td></td><td>连接数据库的用户名</td></tr>
+<tr><td>password</td><td></td><td>连接数据库的密码。如果你不希望密码直接写在配置文件中，可以使用[ConfigFilter](https://github.com/AlibabaTech/druid/wiki/%E4%BD%BF%E7%94%A8ConfigFilter)</td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
