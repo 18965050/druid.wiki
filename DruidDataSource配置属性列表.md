@@ -15,7 +15,18 @@ oracle : jdbc:oracle:thin:@10.20.149.85:1521:ocnauto
 <td>连接数据库的密码。如果你不希望密码直接写在配置文件中，可以使用ConfigFilter。详细看这里：https://github.com/AlibabaTech/druid/wiki/%E4%BD%BF%E7%94%A8ConfigFilter 
 </td></tr>
 
-<tr><td>driverClassName</td><td>根据url自动识别</td><td>这一项可配可不配，如果不配置druid会根据url自动识别dbType，然后选择相应的driverClassName</td></tr>
+<tr><td>driverClassName</td><td>根据url自动识别</td>
+<td>这一项可配可不配，如果不配置druid会根据url自动识别dbType，然后选择相应的driverClassName</td></tr>
+
+<tr><td>initialSize</td><td></td><td></td></tr>
+<tr><td>maxActive</td><td></td><td></td></tr>
+<tr><td>maxIdle</td><td></td><td></td></tr>
+<tr><td>minIdle</td><td></td><td></td></tr>
+<tr><td>maxWait</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
