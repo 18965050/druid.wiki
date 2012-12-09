@@ -30,7 +30,7 @@ oracle : jdbc:oracle:thin:@10.20.149.85:1521:ocnauto
 <tr><td>testOnReturn</td><td>false</td><td>归还连接时执行validationQuery检测连接是否有效，做了这个配置会降低性能</td></tr>
 <tr><td>testWhileIdle</td><td>false</td><td>建议配置为true，不影响性能，并且保证安全性。申请连接的时候检测，如果空闲时间大于timeBetweenEvictionRunsMillis，执行validationQuery检测连接是否有效。</td></tr>
 <tr><td>timeBetweenEvictionRunsMillis</td><td></td><td></td></tr>
-<tr><td>numTestsPerEvictionRun</td><td></td><td>不在使用</td></tr>
+<tr><td>numTestsPerEvictionRun</td><td></td><td>不再使用</td></tr>
 <tr><td>minEvictableIdleTimeMillis</td><td></td><td></td></tr>
 <tr><td>connectionInitSqls</td><td></td><td></td></tr>
 <tr><td>exceptionSorter</td><td></td><td></td></tr>
