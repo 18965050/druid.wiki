@@ -1,3 +1,5 @@
+DruidDataSource配置兼容DBCP，但个别配置的语意有所区别。
+
 <table>
 <tr><td>配置</td><td>缺省值</td><td>说明</td></tr>
 <tr><td>name</td><td></td>
