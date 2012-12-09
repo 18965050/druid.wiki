@@ -18,11 +18,11 @@ oracle : jdbc:oracle:thin:@10.20.149.85:1521:ocnauto
 <tr><td>driverClassName</td><td>根据url自动识别</td>
 <td>这一项可配可不配，如果不配置druid会根据url自动识别dbType，然后选择相应的driverClassName</td></tr>
 
-<tr><td>initialSize</td><td></td><td></td></tr>
-<tr><td>maxActive</td><td></td><td></td></tr>
-<tr><td>maxIdle</td><td></td><td></td></tr>
-<tr><td>minIdle</td><td></td><td></td></tr>
-<tr><td>maxWait</td><td></td><td></td></tr>
+<tr><td>initialSize</td><td>0</td><td>初始化时建立物理连接的个数。初始化发生在显示调用init方法，或者第一次getConnection时</td></tr>
+<tr><td>maxActive</td><td>8</td><td>最大连接池数量</td></tr>
+<tr><td>maxIdle</td><td>8</td><td>已经不再使用，配置了也没效果</td></tr>
+<tr><td>minIdle</td><td></td><td>最小连接池数量</td></tr>
+<tr><td>maxWait</td><td></td><td>获取连接时最大等待时间，单位毫秒。配置了maxWait之后，缺省启用公平锁，并发效率会有所下降，如果需要可以通过配置useUnfairLock属性为true使用非公平锁。</td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
