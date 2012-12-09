@@ -53,6 +53,6 @@ oracle : jdbc:oracle:thin:@10.20.149.85:1521:ocnauto
 防御sql注入的filter:wall
 </td>
 </tr>
-<tr><td>proxyFilter</td><td></td><td>类型是List<Filter> </td></tr>
+<tr><td>proxyFilter</td><td></td><td>类型是List&lt;com.alibaba.druid.filter.Filter&gt; </td></tr>
 <tr><td></td><td></td><td></td></tr>
 </table>
