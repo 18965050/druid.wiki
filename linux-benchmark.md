@@ -4,6 +4,8 @@
 * OS linux 3.5.0-19-generic X86_64
 * CPU 16核32物理线程
 * Memory 48G
+
+# JDK 1.7.0_10测试结果
 <table>
 <tr><td>数据库连接池</td><td>1 thread</td><td>2 threads</td><td>5 threads</td></tr>
 <tr><td>druid</td><td>309</td><td>605</td><td></td></tr>
