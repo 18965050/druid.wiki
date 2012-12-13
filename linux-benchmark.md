@@ -12,7 +12,9 @@
 <tr><td>dbcp</td><td>924</td><td>1,461</td><td>4,062</td><td>4,030</td><td>4,908</td><td></td></tr>
 <tr><td>boneCP</td><td>3,047</td><td>2,055</td><td>2,549</td><td>3,821</td><td>6,367</td><td></td></tr>
 <tr><td>c3p0</td><td>4,018</td><td>8,206</td><td>8,897</td><td>10,667</td><td>12,367</td><td></td></tr>
-<tr><td>proxool</td><td>6912</td><td>4,714</td><td>4,851</td><td>11,908(11连接)</td><td>16,066(抛IndexOutOfBoundsException等异常)</td><td></td></tr>
+<tr><td>proxool</td><td>6912</td><td>4,714</td><td>4,851</td><td>11,908(11连接)</td><td>16,066(抛异常)</td><td></td></tr>
 <tr><td>tomcat-jdbc</td><td>400</td><td>740</td><td>1,811</td><td>1,707</td><td>1,618</td><td></td></tr>
 <tr><td>jboss-datasource</td><td>1,369</td><td>1,105</td><td>4,002</td><td>3,089</td><td>3,483</td><td></td></tr>
 </table>
+## 结果分析
+1. proxool的并发模型完全不靠谱，10个并发时创建了10个连接，在20个并发时，抛IndexOutOfBoundsException等异常。
