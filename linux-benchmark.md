@@ -7,12 +7,12 @@
 
 # JDK 1.7.0_10测试结果
 <table>
-<tr><td>数据库连接池</td><td>1 thread</td><td>2 threads</td><td>5 threads</td></tr>
-<tr><td>druid</td><td>309</td><td>605</td><td>1,028</td></tr>
-<tr><td>dbcp</td><td>924</td><td>1,461</td><td>4,062</td></tr>
-<tr><td>boneCP</td><td>3,047</td><td>2,055</td><td>2,549</td></tr>
-<tr><td>c3p0</td><td>4,018</td><td>8,206</td><td>8,897</td></tr>
-<tr><td>proxool</td><td>6912</td><td>4,714</td><td>4,851</td></tr>
-<tr><td>tomcat-jdbc</td><td>400</td><td>740</td><td>1,811</td></tr>
-<tr><td>jboss-datasource</td><td>1,369</td><td>1,105</td><td>4,002</td></tr>
+<tr><td>数据库连接池</td><td>1 thread</td><td>2 threads</td><td>5 threads</td><td>10 threads</td></tr>
+<tr><td>druid</td><td>309</td><td>605</td><td>1,028</td><td>947</td></tr>
+<tr><td>dbcp</td><td>924</td><td>1,461</td><td>4,062</td><td>4,030</td></tr>
+<tr><td>boneCP</td><td>3,047</td><td>2,055</td><td>2,549</td>3,821<td></td></tr>
+<tr><td>c3p0</td><td>4,018</td><td>8,206</td><td>8,897</td><td>10,667</td></tr>
+<tr><td>proxool</td><td>6912</td><td>4,714</td><td>4,851</td><td>11,908(11连接)</td></tr>
+<tr><td>tomcat-jdbc</td><td>400</td><td>740</td><td>1,811</td><td>1,707</td></tr>
+<tr><td>jboss-datasource</td><td>1,369</td><td>1,105</td><td>4,002</td><td>3,089</td></tr>
 </table>
