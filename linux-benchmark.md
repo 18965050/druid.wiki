@@ -2,17 +2,17 @@
 
 #环境
 * OS linux 3.5.0-19-generic X86_64
-* CPU 16核32物理线程
+* CPU XEON E5-2450 双路共16核32物理线程
 * Memory 48G
 
 # JDK 1.7.0_10测试结果
 <table>
 <tr><td>数据库连接池</td><td>1 thread</td><td>2 threads</td><td>5 threads</td></tr>
-<tr><td>druid</td><td>309</td><td>605</td><td></td></tr>
-<tr><td>dbcp</td><td>924</td><td>1,461</td><td></td></tr>
-<tr><td>boneCP</td><td>3,047</td><td>2,055</td><td></td></tr>
-<tr><td>c3p0</td><td>4,018</td><td>9,661</td><td></td></tr>
-<tr><td>proxool</td><td>6912</td><td>4,714</td><td></td></tr>
-<tr><td>tomcat-jdbc</td><td>400</td><td>740</td><td></td></tr>
-<tr><td>jboss-datasource</td><td>1,369</td><td>1,105</td><td></td></tr>
+<tr><td>druid</td><td>309</td><td>605</td><td>1,028</td></tr>
+<tr><td>dbcp</td><td>924</td><td>1,461</td><td>4,062</td></tr>
+<tr><td>boneCP</td><td>3,047</td><td>2,055</td><td>2，549</td></tr>
+<tr><td>c3p0</td><td>4,018</td><td>8,206</td><td>8,897</td></tr>
+<tr><td>proxool</td><td>6912</td><td>4,714</td><td>4,851</td></tr>
+<tr><td>tomcat-jdbc</td><td>400</td><td>740</td><td>1,811</td></tr>
+<tr><td>jboss-datasource</td><td>1,369</td><td>1,105</td><td>4,002</td></tr>
 </table>
