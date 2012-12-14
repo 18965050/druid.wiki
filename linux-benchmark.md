@@ -30,44 +30,37 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 * Memory 48G
 * JDK 1.7.0_10
 
-# 1 threads
-<table
-<tr><td></td><td>耗时（毫秒）</td><td>物理连接创建次数</td><td>有错误</td></tr>
-<tr><td>druid</td><td>273</td><td>10</td><td></td></tr>
-<tr><td>tomcat-jdbc</td><td>398</td><td>10</td><td></td></tr>
-<tr><td>dbcp</td><td>636</td><td>11</td><td></td></tr>
-<tr><td>jboss-datasource</td><td>1,470</td><td>10</td><td></td></tr>
-<tr><td>boneCP</td><td>3,070</td><td>51</td><td></td></tr>
-<tr><td>c3p0</td><td>4,035</td><td>50</td><td></td></tr>
-<tr><td>proxool</td><td>4,983</td><td>10</td><td></td></tr>
-</table>
+<table>
+<tr>
+<td>数据库连接池</td><td>1 thread</td><td>2 threads</td><td>5 threads</td><td>10 threads</td><td>20 threads	50 threads</td><td>100 threads</td>
+</tr>
+<tr>
+<td>druid</td><td>309</td><td>605</td><td>1,028</td><td>947</td><td>962</td><td>897</td><td>1,238</td></tr>
+<tr>
+<td>dbcp</td><td>924</td><td>1,461</td><td>4,062</td><td>4,030</td><td>4,908</td><td>5,505</td><td>14,517</td>
+</tr>
+<tr>
+<td>boneCP</td><td>3,047</td><td>2,055</td><td>2,549</td><td>3,821</td><td>6,367</td><td>12,865</td><td>18,832</td>
+</tr>
+<tr>
+<td>c3p0</td><td>4,018</td><td>8,206</td><td>8,897</td><td>10,667</td><td>12,367</td><td>25,822</td><td>38,681
+</tr>
+<tr>
+<td>proxool</td><td>6912</td><td>4,714</td><td>4,851</td><td>11,908(11连接)</td><td>16,066(抛异常)</td><td>19,568(抛异常)</td><td>18,036(抛异常)
+</tr>
+<tr>
+<td>tomcat-jdbc</td><td>400</td><td>740</td><td>1,811</td><td>1,707</td><td>1,618</td><td>1,624</td><td>11,905</td>
+</tr>
+<tr>
+<td>jboss-datasource</td><td>1,369</td><td>1,105</td><td>4,002</td><td>3,089</td><td>3,483</td><td>3,665</td><td>11,782</td>
+</tr>
+<table>
+
 ## 结果分析
-1. druid性能最优，并且工作状态正常。
-2. dbcp会创建11个物理连接，超过initialSize和minPoolSize一个。
-3. boneCP和c3p0完全不遵循minPoolSize的配置。
-4. proxool性能最差。
-5. 单线模式下，都没有抛异常。但工作状态符合预期的有druid/tomcat-jdbc/jboss-datasource/proxool，不符合期待的是dbcp/boncCP/c3p0。
-
-# 2 threads
-<table
-<tr><td></td><td>耗时（毫秒）</td><td>物理连接创建次数</td><td>有错误</td></tr>
-<tr><td>druid</td><td>931</td><td>10</td><td></td></tr>
-<tr><td>tomcat-jdbc</td><td>2,157</td><td>10</td><td></td></tr>
-<tr><td>dbcp</td><td>4,012</td><td>11</td><td></td></tr>
-<tr><td>jboss-datasource</td><td>2,499</td><td>10</td><td></td></tr>
-<tr><td>boneCP</td><td>2,324</td><td>51</td><td></td></tr>
-<tr><td>c3p0</td><td>6,429</td><td>50</td><td></td></tr>
-<tr><td>proxool</td><td>5,462</td><td>10</td><td></td></tr>
-</table>
-
-# 5 threads
-<table
-<tr><td></td><td>耗时（毫秒）</td><td>物理连接创建次数</td><td>有错误</td></tr>
-<tr><td>druid</td><td>1,116</td><td>10</td><td></td></tr>
-<tr><td>tomcat-jdbc</td><td>1,815</td><td>10</td><td></td></tr>
-<tr><td>dbcp</td><td>3,918</td><td>11</td><td></td></tr>
-<tr><td>jboss-datasource</td><td>3,624</td><td>10</td><td></td></tr>
-<tr><td>boneCP</td><td>2,697</td><td>51</td><td></td></tr>
-<tr><td>c3p0</td><td>8,481</td><td>50</td><td></td></tr>
-<tr><td>proxool</td><td>3,312</td><td>10</td><td></td></tr>
-</table>
+1. Druid是性能最好的数据库连接池，tomcat-jdbc和druid性能接近。
+2. proxool在激烈并发时会抛异常，完全不靠谱。
+3. c3p0和proxool都相当慢，慢到影响sql执行效率的地步。
+4. bonecp性能并不优越，采用LinkedTransferQueue并没有能够获得性能提升。
+5. jboss-datasource虽然稳定，但是性能很糟糕
+6. boneCP和c3p0完全不遵循minPoolSize的配置，只要有活动请求，就会用到maxPoolSize。
+7. bonecp和c3p0存在较大并发时使用的物理连接超过maxPoolSize数量，达到maxPoolSize+1
