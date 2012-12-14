@@ -47,3 +47,15 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 3. boneCP和c3p0完全不遵循minPoolSize的配置。
 4. proxool性能最差。
 5. 单线模式下，都没有抛异常。但工作状态符合预期的有druid/tomcat-jdbc/jboss-datasource/proxool，不符合期待的是dbcp/boncCP/c3p0。
+
+# 2 threads
+<table
+<tr><td></td><td>耗时（毫秒）</td><td>物理连接创建次数</td><td>有错误</td></tr>
+<tr><td>druid</td><td>931</td><td>10</td><td></td></tr>
+<tr><td>tomcat-jdbc</td><td>2,157</td><td>10</td><td></td></tr>
+<tr><td>dbcp</td><td>4,012</td><td>11</td><td></td></tr>
+<tr><td>jboss-datasource</td><td>2,499</td><td>10</td><td></td></tr>
+<tr><td>boneCP</td><td>2,324</td><td>51</td><td></td></tr>
+<tr><td>c3p0</td><td>6,429</td><td>50</td><td></td></tr>
+<tr><td>proxool</td><td>5,462</td><td>10</td><td></td></tr>
+</table>
