@@ -1,5 +1,15 @@
 这个测试的目的是验证当前常用数据库连接池的性能。
 
+# testcase
+
+      Connection conn = dataSource.getConnection();
+      conn.close();
+
+* test code
+https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid/benckmark/pool/Case1.java
+
+测试执行申请归还连接1,000,000（一百万）次总耗时性能对比。
+
 #环境
 * OS linux 3.5.0-19-generic X86_64
 * CPU XEON E5-2450 双路共16核32物理线程
