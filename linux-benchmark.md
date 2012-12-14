@@ -59,3 +59,15 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 <tr><td>c3p0</td><td>6,429</td><td>50</td><td></td></tr>
 <tr><td>proxool</td><td>5,462</td><td>10</td><td></td></tr>
 </table>
+
+# 5 threads
+<table
+<tr><td></td><td>耗时（毫秒）</td><td>物理连接创建次数</td><td>有错误</td></tr>
+<tr><td>druid</td><td>1,116</td><td>10</td><td></td></tr>
+<tr><td>tomcat-jdbc</td><td>1,815</td><td>10</td><td></td></tr>
+<tr><td>dbcp</td><td>3,918</td><td>11</td><td></td></tr>
+<tr><td>jboss-datasource</td><td>3,624</td><td>10</td><td></td></tr>
+<tr><td>boneCP</td><td>2,697</td><td>51</td><td></td></tr>
+<tr><td>c3p0</td><td>8,481</td><td>50</td><td></td></tr>
+<tr><td>proxool</td><td>3,312</td><td>10</td><td></td></tr>
+</table>
