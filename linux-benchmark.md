@@ -32,7 +32,7 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 
 <table>
 <tr>
-<td>数据库连接池</td><td>1 thread</td><td>2 threads</td><td>5 threads</td><td>10 threads</td><td>20 threads	50 threads</td><td>100 threads</td>
+<td>数据库连接池</td><td>1 thread</td><td>2 threads</td><td>5 threads</td><td>10 threads</td><td>20 threads</td><td>50 threads</td><td>100 threads</td>
 </tr>
 <tr>
 <td>druid</td><td>309</td><td>605</td><td>1,028</td><td>947</td><td>962</td><td>897</td><td>1,238</td></tr>
