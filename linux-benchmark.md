@@ -173,9 +173,9 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 <td>4,714</td>
 <td>4,851</td>
 <td>11,908</td>
-<td>16,066(抛异常)</td>
-<td>19,568(抛异常)</td>
-<td>18,036(抛异常)</td>
+<td>16,066(Error)</td>
+<td>19,568(Error)</td>
+<td>18,036(Error)</td>
 </tr>
 <tr>
 <td>tomcat-jdbc</td>
