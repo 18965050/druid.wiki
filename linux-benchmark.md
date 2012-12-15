@@ -48,7 +48,7 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 <td>248</td>
 <td>710</td>
 <td>1,133</td>
-<td></td>
+<td>1,134</td>
 <td></td>
 <td></td>
 <td></td>
@@ -58,7 +58,7 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 <td>660</td>
 <td>1,522</td>
 <td>3,545</td>
-<td></td>
+<td>4,176</td>
 <td></td>
 <td></td>
 <td></td>
@@ -68,7 +68,7 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 <td>3,522</td>
 <td>2,930</td>
 <td>2,579</td>
-<td></td>
+<td>3,745</td>
 <td></td>
 <td></td>
 <td></td>
@@ -78,7 +78,7 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 <td>4,275</td>
 <td>9,509</td>
 <td>3,371</td>
-<td></td>
+<td>10,439</td>
 <td></td>
 <td></td>
 <td></td>
@@ -88,7 +88,7 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 <td>7,187</td>
 <td>7,707</td>
 <td>11,037</td>
-<td></td>
+<td>10,777</td>
 <td></td>
 <td></td>
 <td></td>
@@ -98,7 +98,7 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 <td>372</td>
 <td>736</td>
 <td>1,879</td>
-<td></td>
+<td>1,727</td>
 <td></td>
 <td></td>
 <td></td>
@@ -108,7 +108,7 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 <td>1,326</td>
 <td>1,184</td>
 <td>2,928</td>
-<td></td>
+<td>3,765</td>
 <td></td>
 <td></td>
 <td></td>
