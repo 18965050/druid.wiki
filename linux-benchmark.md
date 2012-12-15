@@ -172,7 +172,7 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 <td>6912</td>
 <td>4,714</td>
 <td>4,851</td>
-<td>11,908(11连接)</td>
+<td>11,908</td>
 <td>16,066(抛异常)</td>
 <td>19,568(抛异常)</td>
 <td>18,036(抛异常)</td>
@@ -201,7 +201,7 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 
 ## 结果分析
 1. Druid是性能最好的数据库连接池，tomcat-jdbc和druid性能接近。
-2. proxool在激烈并发时会抛异常，完全不靠谱。
+2. proxool在激烈并发时会抛异常，完全不靠谱。在并发10的情况下，会使用11或者12个物理连接。
 3. c3p0和proxool都相当慢，慢到影响sql执行效率的地步。
 4. bonecp性能并不优越，采用LinkedTransferQueue并没有能够获得性能提升。
 5. jboss-datasource虽然稳定，但是性能很糟糕
