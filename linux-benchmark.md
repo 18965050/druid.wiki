@@ -28,7 +28,7 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 * OS linux 3.5.0-19-generic X86_64
 * CPU XEON E5-2450 双路共16核32物理线程
 * Memory 48G
-#JDK 1.6.0_38
+## JDK 1.6.0_38
 <table>
 <tr>
 <td>数据库连接池</td>
