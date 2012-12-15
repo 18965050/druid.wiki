@@ -43,7 +43,7 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 </tr>
 <tr>
 <td>druid</td>
-<td></td>
+<td>248</td>
 <td></td>
 <td></td>
 <td></td>
@@ -53,7 +53,7 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 </tr>
 <tr>
 <td>dbcp</td>
-<td></td>
+<td>660</td>
 <td></td>
 <td></td>
 <td></td>
@@ -63,7 +63,7 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 </tr>
 <tr>
 <td>boneCP</td>
-<td></td>
+<td>3,522</td>
 <td></td>
 <td></td>
 <td></td>
@@ -73,7 +73,7 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 </tr>
 <tr>
 <td>c3p0</td>
-<td></td>
+<td>4,275</td>
 <td></td>
 <td></td>
 <td></td>
@@ -93,7 +93,7 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 </tr>
 <tr>
 <td>tomcat-jdbc</td>
-<td></td>
+<td>372</td>
 <td></td>
 <td></td>
 <td></td>
@@ -103,7 +103,7 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 </tr>
 <tr>
 <td>jboss-datasource</td>
-<td></td>
+<td>1,326</td>
 <td></td>
 <td></td>
 <td></td>
