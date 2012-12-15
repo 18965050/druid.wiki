@@ -29,6 +29,8 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 * CPU XEON E5-2450 双路共16核32物理线程
 * Memory 48G
 
+这是一台双路至强CPU的工作站，比我之前在mac book pro上做的测试，更接近真实服务器的运行环境。
+
 ## JDK 1.6.0_38
 <table>
 <tr>
