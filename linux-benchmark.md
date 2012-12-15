@@ -47,7 +47,7 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 <td>druid</td>
 <td>248</td>
 <td>710</td>
-<td></td>
+<td>1,133</td>
 <td></td>
 <td></td>
 <td></td>
@@ -57,7 +57,7 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 <td>dbcp</td>
 <td>660</td>
 <td>1,522</td>
-<td></td>
+<td>3,545</td>
 <td></td>
 <td></td>
 <td></td>
@@ -67,7 +67,7 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 <td>boneCP</td>
 <td>3,522</td>
 <td>2,930</td>
-<td></td>
+<td>2,579</td>
 <td></td>
 <td></td>
 <td></td>
@@ -77,7 +77,7 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 <td>c3p0</td>
 <td>4,275</td>
 <td>9,509</td>
-<td></td>
+<td>3,371</td>
 <td></td>
 <td></td>
 <td></td>
@@ -87,7 +87,7 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 <td>proxool</td>
 <td>7,187</td>
 <td>7,707</td>
-<td></td>
+<td>11,037</td>
 <td></td>
 <td></td>
 <td></td>
@@ -97,7 +97,7 @@ https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid
 <td>tomcat-jdbc</td>
 <td>372</td>
 <td>736</td>
-<td></td>
+<td>1,879</td>
 <td></td>
 <td></td>
 <td></td>
