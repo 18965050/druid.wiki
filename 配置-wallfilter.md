@@ -129,6 +129,10 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <td>selelctAllow</td><td>true</td><td>是否允许执行SELECT语句</td>
 </tr>
 <tr>
+<td>selectAllColumnAllow</td><td>true</td><td>是否允许执行SELECT * FROM T这样的语句。如果设置为false，不允许执行select * from t，但支持select * from (select id, name from t) a
+</td>
+</tr>
+<tr>
 <td>selectIntoAllow</td><td>true</td><td>SELECT查询中是否允许INTO字句</td>
 </tr>
 <tr>
