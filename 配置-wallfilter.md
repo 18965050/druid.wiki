@@ -227,9 +227,6 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <tr>
 <td>wrapAllow</td><td>true</td><td>是否允许调用Connection/Statement/ResultSet的isWrapFor和unwrap方法，这两个方法调用，使得有办法拿到原生驱动的对象，绕过WallFilter的检测直接执行SQL。</td>
 </tr>
-<tr>
-<td>setCatalogAllow</td><td>false</td><td>是否允许调用Connection的setCatalog方法，这个调用会修改当前数据库，认为是一个危险动作</td>
-</tr>
 </table>
 
 ## WallFiler配置说明
