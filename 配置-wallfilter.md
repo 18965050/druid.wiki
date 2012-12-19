@@ -155,9 +155,11 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <tr>
 <td>multiStatementAllow</td><td>false</td><td>是否允许一次执行多条语句，缺省关闭</td>
 </tr>
+<tr>
+<td>describeAllow</td><td>false</td><td>是否允许执行mysql的describe语句，缺省关闭</td>
+</tr>
 </table>
 如果把selectIntoAllow、deleteAllow、updateAllow、insertAllow、mergeAllow都设置为false，这就是一个只读数据源了。
-
 ## 拦截配置－永真条件
 <table>
 <tr>
