@@ -216,6 +216,19 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 </tr>
 </table>
 
+## Jdbc相关配置
+<table>
+<tr>
+<td>配置项</td><td>缺省值</td><td>描述</td>
+</tr>
+<tr>
+<td>metadataAllow</td><td>false</td><td>是否允许调用Connection.getMetadata方法，这个方法调用会暴露数据库的表信息</td>
+</tr>
+<tr>
+<td>wrapAllow</td><td>true</td><td>是否允许调用Connection/Statement/ResultSet的isWrapFor和unwrap方法，这两个方法调用，使得有办法拿到原生驱动的对象，绕过WallFilter的检测直接执行SQL。</td>
+</tr>
+</table>
+
 ## WallFiler配置说明
 <table>
 <tr>
