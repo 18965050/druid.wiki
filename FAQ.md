@@ -3,7 +3,7 @@ English | [中文](https://github.com/AlibabaTech/druid/wiki/%E5%B8%B8%E8%A7%81%
 Welcome everyone to use Druid, FAQ answers here, we want to help.
 
 # 1. What is Druid?
-Druid is the best in the java language database connection pool. Druid to provide a powerful monitoring and extended functionality.
+Druid is the best database connection pool in JAVA. Druid provides powerful monitoring and extended functionality.
 
 # 2. Where to download?
 * released version download：<br/>
