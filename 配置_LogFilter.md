@@ -81,3 +81,6 @@ LogFilter都是缺省使用四种不同的Logger执行输出，看实现代码�
       log4j.logger.druid.sql.Statement=warn,stdout
       log4j.logger.druid.sql.ResultSet=warn,stdout
       
+# 输出可执行的SQL
+* Java启动参数配置方式
+-DstatementExecutableSqlLogEnable=true
