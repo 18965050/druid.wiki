@@ -83,4 +83,11 @@ LogFilter都是缺省使用四种不同的Logger执行输出，看实现代码�
       
 # 输出可执行的SQL
 * Java启动参数配置方式
--DstatementExecutableSqlLogEnable=true
+
+      -Ddruid.log.stmt.executableSql=true
+
+* logFilter参数直接配置
+
+    <bean id="log-filter" class="com.alibaba.druid.filter.logging.Log4jFilter">
+        <property name="statementExecutableSqlLogEnable" value="true" />
+    </bean>
