@@ -1,4 +1,4 @@
-English | [中文](https://github.com/AlibabaTech/druid/wiki/%E9%A6%96%E9%A1%B5)
+English | [中文](https://github.com/alibaba/druid/wiki/%E9%A6%96%E9%A1%B5)
 
 # Download
 * github https://github.com/alibaba/druid/downloads
