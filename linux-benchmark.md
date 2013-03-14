@@ -12,7 +12,7 @@
       conn.close();
 
 * test code
-https://github.com/AlibabaTech/druid/blob/master/src/test/java/com/alibaba/druid/benckmark/pool/Case1.java
+https://github.com/alibaba/druid/blob/master/src/test/java/com/alibaba/druid/benckmark/pool/Case1.java
 
 * test config
 <table>
