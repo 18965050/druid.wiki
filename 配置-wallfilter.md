@@ -203,7 +203,10 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <td>strictSyntaxCheck</td><td>true</td><td>是否进行严格的语法检测，Druid SQL Parser在某些场景不能覆盖所有的SQL语法，出现解析SQL出错，可以临时把这个选项设置为false，同时把SQL反馈给Druid的开发者。</td>
 </tr>
 <tr>
-<td>conditionOpXorAllow</td><td>true</td><td>查询条件中是否允许有XOR条件。XOR不常用，很难判断永真或者永假，所以禁止了。</td>
+<td>conditionOpXorAllow</td><td>false</td><td>查询条件中是否允许有XOR条件。XOR不常用，很难判断永真或者永假，缺省不允许。</td>
+</tr>
+<tr>
+<td>conditionOpBitwseAllow</td><td>false</td><td>查询条件中是否允许有"&"、"~"、"|"、"^"运算符。这些运算符不常用，缺省禁止</td>
 </tr>
 </table>
 
