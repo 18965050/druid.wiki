@@ -196,6 +196,9 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <tr>
 <td>selectUnionCheck</td><td>true</td><td>检测SELECT UNION</td>
 </tr>
+<tr>
+<td>strictSyntaxCheck</td><td>true</td><td>是否进行严格的语法检测，Druid SQL Parser在某些场景不能覆盖所有的SQL语法，出现解析SQL出错，可以临时把这个选项设置为false，同时把SQL反馈给Druid的开发者。</td>
+</tr>
 </table>
 
 ## 禁用对象检测配置
