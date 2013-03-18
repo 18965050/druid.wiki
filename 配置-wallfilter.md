@@ -211,6 +211,9 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <tr>
 <td>minusAllow</td><td>false</td><td>是否允许SELECT * FROM A MINUS SELECT * FROM B这样的语句</td>
 </tr>
+<tr>
+<td>intersectAllow</td><td>false</td><td>是否允许SELECT * FROM A INTERSECT SELECT * FROM B这样的语句</td>
+</tr>
 </table>
 
 ## 禁用对象检测配置
