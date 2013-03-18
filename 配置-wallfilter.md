@@ -148,6 +148,9 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <td>mergeAllow</td><td>true</td><td>是否允许执行MERGE语句，这个只在Oracle中有用</td>
 </tr>
 <tr>
+<td>callAllow</td><td>true</td><td>是否允许通过jdbc的call语法调用存储过程</td>
+</tr>
+<tr>
 <td>truncateAllow</td><td>false</td><td>truncate语句是危险，缺省关闭，若需要自行打开</td>
 </tr>
 <tr>
@@ -192,9 +195,6 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 </tr>
 <tr>
 <td>selectUnionCheck</td><td>true</td><td>检测SELECT UNION</td>
-</tr>
-<tr>
-<td>callAllow</td><td>true</td><td>是否允许通过jdbc的call语法调用存储过程</td>
 </tr>
 </table>
 
