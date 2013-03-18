@@ -208,6 +208,9 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <tr>
 <td>conditionOpBitwseAllow</td><td>false</td><td>查询条件中是否允许有"&"、"~"、"|"、"^"运算符。这些运算符不常用，缺省禁止</td>
 </tr>
+<tr>
+<td>minusAllow</td><td>false</td><td>是否允许SELECT * FROM A MINUS SELECT * FROM B这样的语句</td>
+</tr>
 </table>
 
 ## 禁用对象检测配置
