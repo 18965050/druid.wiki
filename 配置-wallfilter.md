@@ -193,6 +193,9 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <tr>
 <td>selectUnionCheck</td><td>true</td><td>检测SELECT UNION</td>
 </tr>
+<tr>
+<td>callAllow</td><td>true</td><td>是否允许通过jdbc的call语法调用存储过程</td>
+</tr>
 </table>
 
 ## 禁用对象检测配置
