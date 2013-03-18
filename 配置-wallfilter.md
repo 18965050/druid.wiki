@@ -69,11 +69,11 @@ META-INF/druid/wall/sqlserver
 </table>
 从配置目录中以下文件中读取配置：
 
-      permit-variant.txt
-      permit-schema.txt
-      permit-function.txt
-      permit-table.txt
-      permit-object.txt
+      deny-variant.txt
+      deny-schema.txt
+      deny-function.txt
+      deny-table.txt
+      deny-object.txt
 
 指定配置装载的目录是可以指定，例如：
 
@@ -213,6 +213,9 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 </tr>
 <tr>
 <td>intersectAllow</td><td>false</td><td>是否允许SELECT * FROM A INTERSECT SELECT * FROM B这样的语句</td>
+</tr>
+<tr>
+<td>constArithmeticAllow</td><td>false</td><td>拦截常量运算的条件，比如说WHERE FID = 3 - 1，其中"3 - 1"是常量运算表达式。</td>
 </tr>
 </table>
 
