@@ -66,6 +66,14 @@ sqlserver
 META-INF/druid/wall/sqlserver
 </td>
 </tr>
+<tr>
+<td>
+postgres
+</td>
+<td>
+META-INF/druid/wall/postgres
+</td>
+</tr>
 </table>
 从配置目录中以下文件中读取配置：
 
