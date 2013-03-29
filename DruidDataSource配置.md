@@ -20,7 +20,7 @@ DruidDataSource大部分属性都是参考DBCP的，如果你原来就是使用D
 >          <property name="testOnReturn"><value>false</value></property>
 >           
 >          <property name="poolPreparedStatements"><value>true</value></property>
->          <property name="maxPoolPreparedStatementPerConnectionSize"><value>20</value></property>
+>          <property name="maxOpenPreparedStatements"><value>20</value></property>
 >      </bean>
 
 在上面的配置中，通常你需要配置url、username、password，maxActive这三项。
