@@ -162,6 +162,15 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <td>truncateAllow</td><td>false</td><td>truncate语句是危险，缺省关闭，若需要自行打开</td>
 </tr>
 <tr>
+<td>createTableAllow</td><td>false</td><td>是否允许创建表</td>
+</tr>
+<tr>
+<td>alterTableAllow</td><td>false</td><td>是否允许执行Alter Table语句</td>
+</tr>
+<tr>
+<td>dropTableAllow</td><td>false</td><td>是否允许修改表</td>
+</tr>
+<tr>
 <td>commentAllow</td><td>false</td><td>是否允许语句中存在注释，Oracle的用户不用担心，Wall能够识别hints和注释的区别</td>
 </tr>
 <tr>
