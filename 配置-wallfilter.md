@@ -189,7 +189,13 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <td>deleteWhereAlwayTrueCheck</td><td>true</td><td>检查DELETE语句的WHERE子句是否是一个永真条件</td>
 </tr>
 <tr>
+<td>deleteWhereNoneCheck</td><td>false</td><td>检查DELETE语句是否无where条件，这是有风险的，但不是SQL注入类型的风险</td>
+</tr>
+<tr>
 <td>updateWhereAlayTrueCheck</td><td>true</td><td>检查UPDATE语句的WHERE子句是否是一个永真条件</td>
+</tr>
+<tr>
+<td>updateWhereNoneCheck</td><td>false</td><td>检查UPDATE语句是否无where条件，这是有风险的，但不是SQL注入类型的风险</td>
 </tr>
 </table>
 
