@@ -1,0 +1,3 @@
+weblogic中可以配置multiple数据源，一个multiple数据源指向多个数据源，
+jndi再指向配置的multiple，
+druid是否有类似机制，如何配置
