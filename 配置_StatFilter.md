@@ -108,3 +108,10 @@ slowSqlMillis属性也可以通过connectProperties来配置，例如：
       	<property name="filters" value="stat" />
       	<property name="connectionProperties" value="druid.stat.slowSqlMillis=5000" />
       </bean>
+
+# 6. 合并多个DruidDataSource的监控数据
+缺省多个DruidDataSource的监控数据是各自独立的，在Druid-0.2.17版本之后，支持配置公用监控数据，配置参数为useGloalDataSourceStat。例如：
+      <bean id="dataSource" class="com.alibaba.druid.pool.DruidDataSource" init-method="init" destroy-method="close">
+      	... ...
+      	<property name="useGloalDataSourceStat" value="true" />
+      </bean>
