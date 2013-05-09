@@ -122,4 +122,4 @@ slowSqlMillis属性也可以通过connectProperties来配置，例如：
 
 或者通过jvm启动参数来指定，例如：
 
-      -Ddruid. useGloalDataSourceStat=true
+      -Ddruid.useGloalDataSourceStat=true
