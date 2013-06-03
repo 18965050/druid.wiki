@@ -16,7 +16,7 @@ WebStatFilter用于采集web-jdbc关联监控的数据。
       </filter-mapping>
 
 
-# eclusions配置
+# exlusions配置
 经常需要排除一些不必要的url，比如*.js,/jslib/*等等。配置在init-param中。比如：
 
      	<init-param>
