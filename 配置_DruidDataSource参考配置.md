@@ -34,4 +34,4 @@
       </bean>
 通常来说，只需要修改initialSize、minIdle、maxActive。
 
-如果用Oracle，则把poolPreparedStatements配置为true，mysql可以配置为false。
+如果用Oracle，则把poolPreparedStatements配置为true，mysql可以配置为false。分库分表较多的数据库，建议配置为false。
