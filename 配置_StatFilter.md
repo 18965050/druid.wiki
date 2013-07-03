@@ -90,6 +90,10 @@ mergeStat是的MergeStatFilter缩写，我们看MergeStatFilter的实现：
       	<property name="filters" value="stat" />
       	<property name="connectionProperties" value="druid.stat.mergeSql=true" />
       </bean>
+或者通过增加JVM的参数配置:
+
+-Ddruid.stat.mergeSql=true
+
 
 ## 4.1 合并SQL对tddl的支持
 在druid-0.2.17版本之后，sql合并支持tddl，能够对分表进行合并。
@@ -127,4 +131,3 @@ slowSqlMillis属性也可以通过connectProperties来配置，例如：
 全部使用jvm启动参数来配置，可以这样：
 
       -Ddruid.filters=mergeStat -Ddruid.useGloalDataSourceStat=true
-
