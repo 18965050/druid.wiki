@@ -11,3 +11,13 @@ DruidDataSource有一个属性timeBetweenLogStatsMillis，配置timeBetweenLogSt
 
       -Ddruid.timeBetweenLogStatsMillis=300000
 
+DruidDataSource是通过com.alibaba.druid.pool.DruidDataSourceStatLoggerImpl.DruidDataSourceStatLoggerImpl来实现输入监控数据到日志的，你可以自定义一个StatLogger，例如：
+
+      <bean id="myStatLogger" class="com.mycompany.MyStatLogger">
+      	... ...
+      </bean>
+      <bean id="dataSource" class="com.alibaba.druid.pool.DruidDataSource" init-method="init" destroy-method="close">
+      	... ...
+      	<property name="statLogger" ref="myStatLogger" />
+      	... ...
+      </bean>
