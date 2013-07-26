@@ -1,3 +1,5 @@
+Druid中有DruidDataSource/Spring/Web等监控记录，其中DruidDataSource提供了保存监控记录的API。
+
 # 保存DruidDataSource的监控记录
 DruidDataSource有一个属性timeBetweenLogStatsMillis，配置timeBetweenLogStatsMillis>0之后，DruidDataSource会定期把监控数据输出到日志中。
 
