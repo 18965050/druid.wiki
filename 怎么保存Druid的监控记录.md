@@ -6,3 +6,8 @@ DruidDataSource有一个属性timeBetweenLogStatsMillis，配置timeBetweenLogSt
       	<property name="timeBetweenLogStatsMillis" value="300000" />
       	... ...
       </bean>
+
+或者通过jvm启动参数来指定，例如：
+
+      -Ddruid.timeBetweenLogStatsMillis=300000
+
