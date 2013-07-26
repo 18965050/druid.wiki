@@ -1,5 +1,17 @@
 PageUtils是基于Druid SQL Parser实现的分页SQL自动生成类。目前支持MySql、Oracle、DB2、SQL Server四种数据库类型。
 
+# API
+
+      package com.alibaba.druid.sql;
+
+      public class PagerUtils {
+          // 生成获取count的sql
+          public static String count(String sql, String dbType) { }
+          // 生成分页取数的sql
+          public static String limit(String sql, String dbType, int offset, int count) { }
+      }
+
+
 # count函数
       
       import com.alibaba.druid.sql.PagerUtils;
