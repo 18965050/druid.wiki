@@ -12,7 +12,7 @@ PageUtils是基于Druid SQL Parser实现的分页SQL自动生成类。目前支�
       }
 
 
-# count函数使用举例
+# count方法使用举例
       
       import com.alibaba.druid.sql.PagerUtils;
       import com.alibaba.druid.util.JdbcConstants;
@@ -25,3 +25,4 @@ PageUtils是基于Druid SQL Parser实现的分页SQL自动生成类。目前支�
       SELECT COUNT(*)
       FROM t
       
+count方法能够自动去掉selectList上字段，也能够去掉order by，能够自动识别union
