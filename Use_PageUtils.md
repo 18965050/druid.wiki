@@ -12,7 +12,7 @@ PageUtils是基于Druid SQL Parser实现的分页SQL自动生成类。目前支�
       }
 
 
-# count方法使用举例
+# count方法使用介绍
       
       import com.alibaba.druid.sql.PagerUtils;
       import com.alibaba.druid.util.JdbcConstants;
@@ -26,3 +26,20 @@ PageUtils是基于Druid SQL Parser实现的分页SQL自动生成类。目前支�
       FROM t
       
 count方法能够自动去掉selectList上字段，也能够去掉order by，能够自动识别union
+
+# limit使用介绍
+
+      String sql = "select * from t";
+      String result = PagerUtils.limit(sql, JdbcConstants.ORACLE, 20, 10);
+      
+输出结果
+
+      SELECT *
+      FROM (SELECT XX.*, ROWNUM AS RN
+          FROM (SELECT *
+                FROM t
+                ) XX
+          WHERE ROWNUM <= 30
+          ) XXX
+      WHERE RN > 20
+      
