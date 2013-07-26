@@ -12,11 +12,11 @@ PageUtils是基于Druid SQL Parser实现的分页SQL自动生成类。目前支�
       }
 
 
-# count函数
+# count函数使用举例
       
       import com.alibaba.druid.sql.PagerUtils;
       import com.alibaba.druid.util.JdbcConstants;
       
       String sql = "select * from t";
-      String result = PagerUtils.count(sql, JdbcConstants.MYSQL);
+      String result = PagerUtils.count(sql, JdbcConstants.MYSQL); // 这里的dbType是MySql，可以更换为Oracle、DB2和SQL_Server
       
