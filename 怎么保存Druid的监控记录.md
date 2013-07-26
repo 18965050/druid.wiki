@@ -22,7 +22,7 @@ Java代码
       	... ...
       }
 
-XML
+配置
 
       <bean id="myStatLogger" class="com.mycompany.MyStatLogger">
       	... ...
