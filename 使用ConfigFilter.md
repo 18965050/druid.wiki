@@ -33,7 +33,7 @@ DruidDataSource支持jvm启动参数配置filters，所以你可以：
 ## 2.1 执行命令加密数据库密码
 在命令行中执行如下命令：
 <pre>
-java -cp druid-0.2.8.jar com.alibaba.druid.filter.config.ConfigTools you_password
+java -cp druid-0.2.23.jar com.alibaba.druid.filter.config.ConfigTools you_password
 </pre>
 输出
 <pre>
