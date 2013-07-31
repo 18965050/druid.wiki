@@ -16,7 +16,7 @@ Druid内置提供了三种LogFilter（Log4jFilter、CommonsLogFilter、Slf4jLogF
           <property name="filters" value="stat,log4j" />
       </bean>
 
-# loggerName配置
+# 2. loggerName配置
 LogFilter都是缺省使用四种不同的Logger执行输出，看实现代码：
 
       public abstract class LogFilter {
@@ -72,7 +72,7 @@ LogFilter都是缺省使用四种不同的Logger执行输出，看实现代码�
 <tr><td> resultSetCloseAfterLogEnabled</td><td></td></tr>
 </table>
 
-# 3. log4j.properties配置
+# 4. log4j.properties配置
 如果你使用log4j，可以通过log4j.properties文件配置日志输出选项，例如：
       
       log4j.logger.druid.sql=warn,stdout
@@ -81,7 +81,7 @@ LogFilter都是缺省使用四种不同的Logger执行输出，看实现代码�
       log4j.logger.druid.sql.Statement=warn,stdout
       log4j.logger.druid.sql.ResultSet=warn,stdout
       
-# 4. 输出可执行的SQL
+# 5. 输出可执行的SQL
 Java启动参数配置方式
       
       -Ddruid.log.stmt.executableSql=true
