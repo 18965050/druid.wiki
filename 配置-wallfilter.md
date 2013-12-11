@@ -165,7 +165,7 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <td>setAllow</td><td>true</td><td>是否允许使用SET语法</td>
 </tr>
 <tr>
-<td>truncateAllow</td><td>false</td><td>truncate语句是危险，缺省关闭，若需要自行打开</td>
+<td>truncateAllow</td><td>true</td><td>truncate语句是危险，缺省打开，若需要自行关闭</td>
 </tr>
 <tr>
 <td>createTableAllow</td><td>true</td><td>是否允许创建表</td>
@@ -190,6 +190,9 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 </tr>
 <tr>
 <td>describeAllow</td><td>true</td><td>是否允许执行mysql的describe语句，缺省打开</td>
+</tr>
+<tr>
+<td>showAllow</td><td>true</td><td>是否允许执行mysql的show语句，缺省打开</td>
 </tr>
 <tr>
 <td>commitAllow</td><td>true</td><td>是否允许执行commit操作</td>
@@ -263,7 +266,7 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <td>conditionOpXorAllow</td><td>false</td><td>查询条件中是否允许有XOR条件。XOR不常用，很难判断永真或者永假，缺省不允许。</td>
 </tr>
 <tr>
-<td>conditionOpBitwseAllow</td><td>false</td><td>查询条件中是否允许有"&"、"~"、"|"、"^"运算符。这些运算符不常用，缺省禁止</td>
+<td>conditionOpBitwseAllow</td><td>true</td><td>查询条件中是否允许有"&"、"~"、"|"、"^"运算符。</td>
 </tr>
 <tr>
 <td>conditionDoubleConstAllow</td><td>false</td><td>查询条件中是否允许连续两个常量运算表达式</td>
@@ -275,7 +278,10 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <td>intersectAllow</td><td>true</td><td>是否允许SELECT * FROM A INTERSECT SELECT * FROM B这样的语句</td>
 </tr>
 <tr>
-<td>constArithmeticAllow</td><td>false</td><td>拦截常量运算的条件，比如说WHERE FID = 3 - 1，其中"3 - 1"是常量运算表达式。</td>
+<td>constArithmeticAllow</td><td>true</td><td>拦截常量运算的条件，比如说WHERE FID = 3 - 1，其中"3 - 1"是常量运算表达式。</td>
+</tr>
+<tr>
+<td>limitZeroAllow</td><td>false</td><td>是否允许limit 0这样的语句</td>
 </tr>
 </table>
 
@@ -310,7 +316,7 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <td>配置项</td><td>缺省值</td><td>描述</td>
 </tr>
 <tr>
-<td>metadataAllow</td><td>false</td><td>是否允许调用Connection.getMetadata方法，这个方法调用会暴露数据库的表信息</td>
+<td>metadataAllow</td><td>true</td><td>是否允许调用Connection.getMetadata方法，这个方法调用会暴露数据库的表信息</td>
 </tr>
 <tr>
 <td>wrapAllow</td><td>true</td><td>是否允许调用Connection/Statement/ResultSet的isWrapFor和unwrap方法，这两个方法调用，使得有办法拿到原生驱动的对象，绕过WallFilter的检测直接执行SQL。</td>
