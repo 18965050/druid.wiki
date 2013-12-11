@@ -205,8 +205,6 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 </tr>
 <tr>
 <td>updateWhereNoneCheck</td><td>false</td><td>检查UPDATE语句是否无where条件，这是有风险的，但不是SQL注入类型的风险</td>
-<td>conditionAndAlwayTrueAllow</td><td>false</td><td>检查WHERE/HAVING子句中是否包含AND永真条件</td>
-<td>conditionAndAlwayFalseAllow</td><td>false</td><td>检查WHERE/HAVING子句中是否包含AND永假条件</td>
 </tr>
 </tr>
 </table>
