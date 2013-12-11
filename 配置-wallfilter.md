@@ -153,6 +153,9 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <td>insertAllow</td><td>true</td><td>是否允许执行INSERT语句</td>
 </tr>
 <tr>
+<td>replaceAllow</td><td>true</td><td>是否允许执行REPLACE语句</td>
+</tr>
+<tr>
 <td>mergeAllow</td><td>true</td><td>是否允许执行MERGE语句，这个只在Oracle中有用</td>
 </tr>
 <tr>
@@ -254,10 +257,10 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <td>conditionDoubleConstAllow</td><td>false</td><td>查询条件中是否允许连续两个常量运算表达式</td>
 </tr>
 <tr>
-<td>minusAllow</td><td>false</td><td>是否允许SELECT * FROM A MINUS SELECT * FROM B这样的语句</td>
+<td>minusAllow</td><td>true</td><td>是否允许SELECT * FROM A MINUS SELECT * FROM B这样的语句</td>
 </tr>
 <tr>
-<td>intersectAllow</td><td>false</td><td>是否允许SELECT * FROM A INTERSECT SELECT * FROM B这样的语句</td>
+<td>intersectAllow</td><td>true</td><td>是否允许SELECT * FROM A INTERSECT SELECT * FROM B这样的语句</td>
 </tr>
 <tr>
 <td>constArithmeticAllow</td><td>false</td><td>拦截常量运算的条件，比如说WHERE FID = 3 - 1，其中"3 - 1"是常量运算表达式。</td>
