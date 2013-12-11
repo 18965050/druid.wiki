@@ -162,6 +162,9 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <td>callAllow</td><td>true</td><td>是否允许通过jdbc的call语法调用存储过程</td>
 </tr>
 <tr>
+<td>setAllow</td><td>true</td><td>是否允许使用SET语法</td>
+</tr>
+<tr>
 <td>truncateAllow</td><td>false</td><td>truncate语句是危险，缺省关闭，若需要自行打开</td>
 </tr>
 <tr>
@@ -183,7 +186,16 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <td>multiStatementAllow</td><td>false</td><td>是否允许一次执行多条语句，缺省关闭</td>
 </tr>
 <tr>
-<td>describeAllow</td><td>false</td><td>是否允许执行mysql的describe语句，缺省关闭</td>
+<td>useAllow</td><td>true</td><td>是否允许执行mysql的use语句，缺省打开</td>
+</tr>
+<tr>
+<td>describeAllow</td><td>true</td><td>是否允许执行mysql的describe语句，缺省打开</td>
+</tr>
+<tr>
+<td>commitAllow</td><td>true</td><td>是否允许执行commit操作</td>
+</tr>
+<tr>
+<td>rollbackAllow</td><td>true</td><td>是否允许执行roll back操作</td>
 </tr>
 </table>
 如果把selectIntoAllow、deleteAllow、updateAllow、insertAllow、mergeAllow都设置为false，这就是一个只读数据源了。
