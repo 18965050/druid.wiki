@@ -162,13 +162,13 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <td>truncateAllow</td><td>false</td><td>truncate语句是危险，缺省关闭，若需要自行打开</td>
 </tr>
 <tr>
-<td>createTableAllow</td><td>false</td><td>是否允许创建表</td>
+<td>createTableAllow</td><td>true</td><td>是否允许创建表</td>
 </tr>
 <tr>
-<td>alterTableAllow</td><td>false</td><td>是否允许执行Alter Table语句</td>
+<td>alterTableAllow</td><td>true</td><td>是否允许执行Alter Table语句</td>
 </tr>
 <tr>
-<td>dropTableAllow</td><td>false</td><td>是否允许修改表</td>
+<td>dropTableAllow</td><td>true</td><td>是否允许修改表</td>
 </tr>
 <tr>
 <td>commentAllow</td><td>false</td><td>是否允许语句中存在注释，Oracle的用户不用担心，Wall能够识别hints和注释的区别</td>
@@ -207,10 +207,13 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <td>updateWhereNoneCheck</td><td>false</td><td>检查UPDATE语句是否无where条件，这是有风险的，但不是SQL注入类型的风险</td>
 </tr>
 <tr>
-<td>conditionAndAlwayTrueAllow</td><td>false</td><td>检查WHERE/HAVING子句中是否包含AND永真条件</td>
+<td>conditionAndAlwayTrueAllow</td><td>false</td><td>检查查询条件(WHERE/HAVING子句)中是否包含AND永真条件</td>
 </tr>
 <tr>
-<td>conditionAndAlwayFalseAllow</td><td>false</td><td>检查WHERE/HAVING子句中是否包含AND永假条件</td>
+<td>conditionAndAlwayFalseAllow</td><td>false</td><td>检查查询条件(WHERE/HAVING子句)中是否包含AND永假条件</td>
+</tr>
+<tr>
+<td>conditionLikeTrueAllow</td><td>true</td><td>检查查询条件(WHERE/HAVING子句)中是否包含AND永假条件</td>
 </tr>
 </tr>
 </table>
@@ -246,6 +249,9 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 </tr>
 <tr>
 <td>conditionOpBitwseAllow</td><td>false</td><td>查询条件中是否允许有"&"、"~"、"|"、"^"运算符。这些运算符不常用，缺省禁止</td>
+</tr>
+<tr>
+<td>conditionDoubleConstAllow</td><td>false</td><td>查询条件中是否允许连续两个常量运算表达式</td>
 </tr>
 <tr>
 <td>minusAllow</td><td>false</td><td>是否允许SELECT * FROM A MINUS SELECT * FROM B这样的语句</td>
