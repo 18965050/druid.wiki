@@ -231,7 +231,7 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <td>conditionAndAlwayFalseAllow</td><td>false</td><td>检查查询条件(WHERE/HAVING子句)中是否包含AND永假条件</td>
 </tr>
 <tr>
-<td>conditionLikeTrueAllow</td><td>true</td><td>检查查询条件(WHERE/HAVING子句)中是否包含AND永假条件</td>
+<td>conditionLikeTrueAllow</td><td>true</td><td>检查查询条件(WHERE/HAVING子句)中是否包含LIKE永真条件</td>
 </tr>
 </tr>
 </table>
