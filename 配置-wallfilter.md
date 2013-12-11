@@ -227,6 +227,15 @@ sqlserver : META-INF/druid/wall/sqlserver  <br/>
 <td>selectUnionCheck</td><td>true</td><td>检测SELECT UNION</td>
 </tr>
 <tr>
+<td>selectMinusCheck</td><td>true</td><td>检测SELECT MINUS</td>
+</tr>
+<tr>
+<td>selectExceptCheck</td><td>true</td><td>检测SELECT EXCEPT</td>
+</tr>
+<tr>
+<td>selectIntersectCheck</td><td>true</td><td>检测SELECT INTERSECT</td>
+</tr>
+<tr>
 <td>mustParameterized</td><td>false</td><td>是否必须参数化，如果为True，则不允许类似WHERE ID = 1这种不参数化的SQL</td>
 </tr>
 <tr>
