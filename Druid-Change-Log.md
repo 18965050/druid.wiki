@@ -55,3 +55,30 @@
 ### Improvement
 * 添加对log4jdbc支持，方便调试打印mybatis动态SQL。#557
 * 添加logDiffrentThread开关，修复tddl反馈的WARN级别的日志输出量过大的问题；#518
+
+# 1.0.5
+### BugFix
+* 解决浮点数解析慢，cpu飙高问题
+* 修复SELECT * FROM t1 STRAIGHT_JOIN t2 ON t2.a=t1.a中 STRAIGHT_JOIN解析错误
+
+### Improvement
+* 误报：修改规则，解决用户反馈误报问题
+  * 永真误报，where后第一个子条件永真可以不报；
+  * 解决if表达式导致的 part alway false 误报；
+  * comment拦截与语法错误拦截分开，comment拦截规则改进，只对末尾注释或者出现sql关键词的行内注释做拦截。
+* 最慢查询发生时间采用24小时制，区分上午和下午。
+* 个别拼写错误修改。
+
+# 1.0.4
+### BugFix
+* 修复 alter table t comment 'xx' 解析错误
+* 修复 alter table t1 rename to/as t2 解析错误
+
+### Improvement
+
+* 误报：修改规则，解决用户反馈误报问题
+  * empty select has condition 规则去掉；
+  * union表达式中，如果union最左的是没有from的不拦截；
+  * 去掉delete、update with no condition的规则，对这种非规范操作不拦截；
+  * 允许rename table操作；
+* 对SQL语法解析错误，Violation 信息显式给出"syntax error"提示，同时加上异常信息
