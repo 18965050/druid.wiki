@@ -30,3 +30,28 @@
 * 支持异步填充连接池； #572
 * 支持连接池无可用连接时，直接返回，不等待；#572
 * 完善sql解析出错信息：解析出错信息输出sql片段。#588
+
+# 1.0.6
+### BugFix
+* 修复insert语句values中子查询丢失括号的问题；
+* 修复mysql like（如LIKE \"%\"'温'\"%\""）解析错误；#541
+* 修复oracle 含if 表达式 的sql format错误；#519
+* 修复DruidDataSource.logStats方法抛NPE异常的问题；#542
+* 修复配置文件中filter多一个空格就会导致加载配置失败的问题；#544
+* 修复create table语法解析的bug：一是字段无法设置COLLATE,另一个是不支持table option：[DEFAULT] COLLATE [=] collation_name中的等于号；#535
+* 修复个别数值运算表达式解析或计算结果错误的问题。
+* 修复oracle listagg函数解析错误。#534
+* 修复语法错误的sql语句只解析一部分，返回不完成整的statement对象，不抛异常的问题。#521
+* 修复个别SQL参数化失败的问题:
+  * 十六进制值不能参数化的问题；
+  * 多条sql语句只参数化首句的问题；
+  * 带注释sql参数化失败的问题；
+  * 数值表达式（类似0 = 650954981082695）参数失败的问题；
+  * create view语句参数化不完整的问题；
+  * 类似WHERE nodeid = _gbk '619'参数化失败的问题；
+  * SQL Server参数化sql时有名字的变量导致参数化失败的问题；
+* 修复union子查询解析错误。#552
+
+### Improvement
+* 添加对log4jdbc支持，方便调试打印mybatis动态SQL。#557
+* 添加logDiffrentThread开关，修复tddl反馈的WARN级别的日志输出量过大的问题；#518
