@@ -6,16 +6,16 @@
   - 把DDL之类的SQL用其他手段来实现
   - 将 `stat-filter` 的 `mergeSql` 属性给设置为 `false`
 
-	<!-- 配置druid监控spring jdbc -->
-	<bean id="stat-filter" class="com.alibaba.druid.filter.stat.StatFilter">
-	    <property name="slowSqlMillis" value="3000" />
-	    <!-- 统计慢SQL的开关 -->
-	    <property name="logSlowSql" value="true" />
-	    <!-- 在统计中合并同类SQL的开关 -->
-	    <property name="mergeSql" value="false" />
-	</bean>
+    <!-- 配置druid监控spring jdbc -->
+    <bean id="stat-filter" class="com.alibaba.druid.filter.stat.StatFilter">
+        <property name="slowSqlMillis" value="3000" />
+        <!-- 统计慢SQL的开关 -->
+        <property name="logSlowSql" value="true" />
+        <!-- 在统计中合并同类SQL的开关 -->
+        <property name="mergeSql" value="false" />
+    </bean>
 
-----
+##
 
 版本：0.2.12
 SQL语句：
