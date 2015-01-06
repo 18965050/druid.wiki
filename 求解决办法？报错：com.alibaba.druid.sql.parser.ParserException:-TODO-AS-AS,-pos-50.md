@@ -1,3 +1,22 @@
+##
+这个不是什么错，算是一个运行时异常,而且不是在主线程中的，或者已经被捕获了,但是异常信息照样输出到了控制台之中。
+原因是你的SQL不是标准SQL，所以SQL合并时出错了。
+
+* 解决方法:
+  - 把DDL之类的SQL用其他手段来实现
+  - 将 `stat-filter` 的 `mergeSql` 属性给设置为 `false`
+
+	<!-- 配置druid监控spring jdbc -->
+	<bean id="stat-filter" class="com.alibaba.druid.filter.stat.StatFilter">
+	    <property name="slowSqlMillis" value="3000" />
+	    <!-- 统计慢SQL的开关 -->
+	    <property name="logSlowSql" value="true" />
+	    <!-- 在统计中合并同类SQL的开关 -->
+	    <property name="mergeSql" value="false" />
+	</bean>
+
+----
+
 版本：0.2.12
 SQL语句：
 create table sto_scandata_bak_2013_05_08_023000 AS (select * from  sto_scandata t where t.delflag=1 )
