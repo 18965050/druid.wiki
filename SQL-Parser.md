@@ -4,7 +4,8 @@ SQL Parser是Druid的一个重要组成部分，Druid内置使用SQL Parser来�
 Druid的sql parser是目前支持各种数据语法最完备的SQL Parser。目前对各种数据库的支持如下：
 <table>
 <tr><td>数据库</td><td>DML</td><td>DDL</td></tr>
-<tr><td>mysql</td><td>完全支持</td><td>支持大部分</td></tr>
+<tr><td>odps</td><td>完全支持</td><td>完全支持</td></tr>
+<tr><td>mysql</td><td>完全支持</td><td>完全支持</td></tr>
 <tr><td>oracle</td><td>大部分</td><td>支持大部分</td></tr>
 <tr><td>postgresql</td><td>完全支持</td><td>支持大部分</td></tr>
 <tr><td>sql server</td><td>支持常用的</td><td>支持常用的ddl</td></tr>
