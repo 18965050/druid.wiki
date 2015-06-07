@@ -1,4 +1,4 @@
-SQLParser之后得到AST（抽象语法树）之后，可以修改AST来添加条件。Druid提供了一个易于使用的工具类方法：
+SQLParser之后得到AST（抽象语法树）之后，可以修改AST来添加条件。Druid在1.1.15版本后提供了一个易于使用的工具类方法：
 
     com.alibaba.druid.sql.SQLUtils.addCondition(String, String, String)
 
