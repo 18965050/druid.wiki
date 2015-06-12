@@ -42,7 +42,7 @@ oracle : jdbc:oracle:thin:@10.20.149.85:1521:ocnauto
 </tr>
 <tr><td>numTestsPerEvictionRun</td><td></td><td>不再使用，一个DruidDataSource只支持一个EvictionRun</td></tr>
 
-<tr><td>minEvictableIdleTimeMillis</td><td></td>30分钟（1.0.14）<td>连接保持空闲而不被驱逐的最长时间</td></tr>
+<tr><td>minEvictableIdleTimeMillis</td><td>30分钟（1.0.14）</td><td>连接保持空闲而不被驱逐的最长时间</td></tr>
 
 <tr><td>connectionInitSqls</td><td></td><td>物理连接初始化的时候执行的sql</td></tr>
 
