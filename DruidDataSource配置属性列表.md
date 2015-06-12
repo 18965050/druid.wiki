@@ -36,7 +36,7 @@ oracle : jdbc:oracle:thin:@10.20.149.85:1521:ocnauto
 <tr><td>timeBetweenEvictionRunsMillis</td><td></td>
 <td>
 有两个含义：<br/>
-1) Destroy线程会检测连接的间隔时间
+1) Destroy线程会检测连接的间隔时间，如果连接空闲时间大于等于minEvictableIdleTimeMillis则关闭物理连接
 2) testWhileIdle的判断依据，详细看testWhileIdle属性的说明
 </td>
 </tr>
