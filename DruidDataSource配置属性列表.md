@@ -5,7 +5,7 @@ DruidDataSource配置兼容DBCP，但个别配置的语意有所区别。
 <tr><td>name</td><td></td>
 <td>配置这个属性的意义在于，如果存在多个数据源，监控的时候可以通过名字来区分开来。<br/>如果没有配置，将会生成一个名字，格式是："DataSource-" + System.identityHashCode(this).
 <br/>
-另外配置此属性至少在1.0.5版本中是不起作用的，强行设置name会出错，<a href="http://blog.csdn.net/lanmo555/article/details/41248763">详情-点此处</a>。
+另外配置此属性至少在1.0.5版本中是不起作用的，强行设置name会出错<br/><a href="http://blog.csdn.net/lanmo555/article/details/41248763">详情-点此处</a>。
 </td></tr>
 
 <tr><td>url</td><td></td><td>连接数据库的url，不同数据库不一样。例如：<br/>
