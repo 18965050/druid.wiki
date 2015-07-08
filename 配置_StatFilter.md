@@ -121,13 +121,13 @@ slowSqlMillis属性也可以通过connectProperties来配置，例如：
 
       <bean id="dataSource" class="com.alibaba.druid.pool.DruidDataSource" init-method="init" destroy-method="close">
       	... ...
-      	<property name="useGloalDataSourceStat" value="true" />
+      	<property name="useGlobalDataSourceStat" value="true" />
       </bean>
 
 或者通过jvm启动参数来指定，例如：
 
-      -Ddruid.useGloalDataSourceStat=true
+      -Ddruid.useGlobalDataSourceStat=true
 
 全部使用jvm启动参数来配置，可以这样：
 
-      -Ddruid.filters=mergeStat -Ddruid.useGloalDataSourceStat=true
+      -Ddruid.filters=mergeStat -Ddruid.useGlobalDataSourceStat=true
