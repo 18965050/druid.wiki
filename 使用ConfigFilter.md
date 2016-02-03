@@ -33,11 +33,13 @@ DruidDataSource支持jvm启动参数配置filters，所以你可以：
 ## 2.1 执行命令加密数据库密码
 在命令行中执行如下命令：
 <pre>
-java -cp druid-0.2.23.jar com.alibaba.druid.filter.config.ConfigTools you_password
+java -cp druid-1.0.16.jar com.alibaba.druid.filter.config.ConfigTools you_password
 </pre>
 输出
 <pre>
-h9gzp23dkJIZ95Xzj/waxsC2oJ1JoWTh76o4aw7+uGGh63ovAULVOrPewOwHP5i3LCIXqNyvpxJ2nceDFBbzVw==
+privateKey:MIIBVgIBADANBgkqhkiG9w0BAQEFAASCAUAwggE8AgEAAkEA6+4avFnQKP+O7bu5YnxWoOZjv3no4aFV558HTPDoXs6EGD0HP7RzzhGPOKmpLQ1BbA5viSht+aDdaxXp6SvtMQIDAQABAkAeQt4fBo4SlCTrDUcMANLDtIlax/I87oqsONOg5M2JS0jNSbZuAXDv7/YEGEtMKuIESBZh7pvVG8FV531/fyOZAiEA+POkE+QwVbUfGyeugR6IGvnt4yeOwkC3bUoATScsN98CIQDynBXC8YngDNwZ62QPX+ONpqCel6g8NO9VKC+ETaS87wIhAKRouxZL38PqfqV/WlZ5ZGd0YS9gA360IK8zbOmHEkO/AiEAsES3iuvzQNYXFL3x9Tm2GzT1fkSx9wx+12BbJcVD7AECIQCD3Tv9S+AgRhQoNcuaSDNluVrL/B/wOmJRLqaOVJLQGg==
+publicKey:MFwwDQYJKoZIhvcNAQEBBQADSwAwSAJBAOvuGrxZ0Cj/ju27uWJ8VqDmY7956OGhVeefB0zw6F7OhBg9Bz+0c84RjzipqS0NQWwOb4kobfmg3WsV6ekr7TECAwEAAQ==
+password:PNak4Yui0+2Ft6JSoKBsgNPl+A033rdLhFw+L0np1o+HDRrCo9VkCuiiXviEMYwUgpHZUFxb2FpE0YmSguuRww==
 </pre>
 输入你的数据库密码，输出的是加密后的结果。
 
@@ -47,9 +49,9 @@ h9gzp23dkJIZ95Xzj/waxsC2oJ1JoWTh76o4aw7+uGGh63ovAULVOrPewOwHP5i3LCIXqNyvpxJ2nceD
           init-method="init" destroy-method="close">
           <property name="url" value="jdbc:derby:memory:spring-test;create=true" />
           <property name="username" value="sa" />
-          <property name="password" value="h9gzp23dkJIZ95Xzj/waxsC2oJ1JoWTh76o4aw7+uGGh63ovAULVOrPewOwHP5i3LCIXqNyvpxJ2nceDFBbzVw==" />
+          <property name="password" value="${password}" />
           <property name="filters" value="config" />
-          <property name="connectionProperties" value="config.decrypt=true" />
+          <property name="connectionProperties" value="config.decrypt=true;config.decrypt.key=${publickey}" />
       </bean>
 
 ## 2.3 配置参数，让ConfigFilter解密密码
