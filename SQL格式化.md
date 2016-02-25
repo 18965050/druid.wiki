@@ -22,4 +22,6 @@ Druid SQL Parser提供了格式化代码的工具类。
         String formatPGSql(String);
         String formatOracle(String);
         String formatMySql(String);
+        String formatSQLServer(String);
+        String formatOdps(String);
     }
