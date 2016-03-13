@@ -1,1 +1,0 @@
-请问jboss jndi,如何配置druid
