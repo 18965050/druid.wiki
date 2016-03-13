@@ -1,8 +1,21 @@
 Druid SQL Parser提供了格式化代码的工具类。
 
+# 格式化的工具类API
+```java
+package com.alibaba.druid.sql;
+
+public class SQLUtils {
+    String format(String sq, String dbType);
+    String format(String sq, String dbType, FormatOption option);
+}
+```
+* 其中dbType支持mysql/postgresql/odps/oracle/db2/sqlserver
+* option缺省有SQLUtils.DEFAULT_FORMAT_OPTION（大写）、SQLUtils.DEFAULT_LCASE_FORMAT_OPTION（小写）两种可以选择，也可按需要定制化。
+
 # MySQL 格式化
 ```java
 import com.alibaba.druid.sql.SQLUtils;
+import com.alibaba.druid.util.JdbcConstants;
 
 String sql = "update t set name = 'x' where id < 100 limit 10";
 String formattedSql = SQLUtils.format(sql, JdbcConstants.MYSQL);
@@ -23,14 +36,4 @@ update t
 set name = 'x'
 where id < 100
 limit 10
-```
-
-# 格式化的工具类API
-```java
-package com.alibaba.druid.sql;
-
-public class SQLUtils {
-    String format(String sq, String dbType);
-    String format(String sq, String dbType, FormatOption option);
-}
 ```
