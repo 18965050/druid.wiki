@@ -1,1 +1,1 @@
-Druid已经支持全部mysql的语法，包括mysql 5.7的语法，包括ddl和dml。
+Druid 1.0.8已经支持全部mysql的语法，包括mysql 5.7的语法，包括ddl和dml。
