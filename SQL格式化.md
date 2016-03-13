@@ -19,7 +19,8 @@ import com.alibaba.druid.util.JdbcConstants;
 
 String sql = "update t set name = 'x' where id < 100 limit 10";
 String result = SQLUtils.format(sql, JdbcConstants.MYSQL);
-String result_lcase = SQLUtils.format(sql, JdbcConstants.MYSQL, SQLUtils.DEFAULT_LCASE_FORMAT_OPTION);
+String result_lcase = SQLUtils.format(sql
+                         , JdbcConstants.MYSQL, SQLUtils.DEFAULT_LCASE_FORMAT_OPTION);
 System.out.println(result); // 缺省大写格式
 System.out.println(result_lcase); // 小写格式
 ```
