@@ -24,6 +24,38 @@ StatViewServlet是一个标准的javax.servlet.http.HttpServlet，需要配置�
 http://110.76.43.235:9000/druid/index.html <br/>
 http://110.76.43.235:8080/mini-web/druid/index.html <br/>
 
+## 1.1 配置监控页面访问密码
+需要配置Servlet的 `loginUsername` 和 `loginPassword`这两个初始参数。
+
+具体可以参考: [为Druid监控配置访问权限(配置访问监控信息的用户与密码)](http://blog.csdn.net/renfufei/article/details/39553639)
+
+示例如下:
+
+	<!-- 配置 Druid 监控信息显示页面 -->  
+	<servlet>  
+	    <servlet-name>DruidStatView</servlet-name>  
+	    <servlet-class>com.alibaba.druid.support.http.StatViewServlet</servlet-class>  
+	    <init-param>  
+		<!-- 允许清空统计数据 -->  
+		<param-name>resetEnable</param-name>  
+		<param-value>true</param-value>  
+	    </init-param>  
+	    <init-param>  
+		<!-- 用户名 -->  
+		<param-name>loginUsername</param-name>  
+		<param-value>druid</param-value>  
+	    </init-param>  
+	    <init-param>  
+		<!-- 密码 -->  
+		<param-name>loginPassword</param-name>  
+		<param-value>druid</param-value>  
+	    </init-param>  
+	</servlet>  
+	<servlet-mapping>  
+	    <servlet-name>DruidStatView</servlet-name>  
+	    <url-pattern>/druid/*</url-pattern>  
+	</servlet-mapping>  
+
 # 2. 配置allow和deny
 StatViewSerlvet展示出来的监控信息比较敏感，是系统运行的内部情况，如果你需要做访问控制，可以配置allow和deny这两个参数。比如：
 
