@@ -93,3 +93,5 @@ DBA does not want to directly write the password in the config file, Druid provi
 
 # 22. How to participate in the development of Druid?
 Druid is an open source project, hosted on github.com, you can "pull request". see here : https://github.com/alibaba/druid/wiki/%E5%A6%82%E4%BD%95%E5%8F%82%E4%B8%8E
+# 23. Welcome discuss and improvement !
+(Welcome to join QQ Group: 240619787 for discuss and study Druid)
