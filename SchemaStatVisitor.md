@@ -15,7 +15,7 @@ System.out.println(statVisitor.getConditions()); // [t_user.id = 1]
 ```
 
 ### CreateTable Stat
-```
+```java
 String sql = "create table t_org (fid int, name varchar(256))";
 
 String dbType = JdbcConstants.MYSQL;
